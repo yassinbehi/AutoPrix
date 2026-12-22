@@ -1,10 +1,5 @@
 # AutoPrix
 
-> **Compte administrateur (base locale de développement)**
->
-> | E-mail | Mot de passe | Page |
-> |---|---|---|
-> | `behiyassin98@gmail.com` | `12345678` | http://localhost:3000/admin (lien « Admin » dans l'en-tête une fois connecté) |
 >
 
 Marketplace de voitures d'occasion en Tunisie. Chaque annonce affiche le prix du vendeur et le prix estimé par un
