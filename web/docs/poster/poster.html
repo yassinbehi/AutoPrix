@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AutoPrix poster</title><style>
+@font-face{font-family:B;font-weight:400;src:url(fonts/barlow-latin-400-normal.woff2)}
+@font-face{font-family:B;font-weight:500;src:url(fonts/barlow-latin-500-normal.woff2)}
+@font-face{font-family:B;font-weight:600;src:url(fonts/barlow-latin-600-normal.woff2)}
+@font-face{font-family:B;font-weight:700;src:url(fonts/barlow-latin-700-normal.woff2)}
+@font-face{font-family:T;font-weight:600;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2)}
+@font-face{font-family:T;font-weight:700;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2)}
+@page{size:594mm 841mm;margin:0}
+*{box-sizing:border-box;margin:0}
+html{width:2245px;height:3178px;overflow:hidden}
+body{zoom:.94;width:2388.3px;height:3380.8px;display:flex;flex-direction:column;overflow:hidden;font:32px/1.36 B,Arial,sans-serif;color:#15191e;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,.n{font-family:T,Arial,sans-serif;font-weight:700;line-height:1.05}
+h2{font-size:64px;margin-bottom:26px}h3{font-size:42px;margin-bottom:10px}
+section,header,footer{padding:50px 110px}
+header{background:#15191e;color:#fff;display:grid;grid-template-columns:1fr 690px;gap:90px;align-items:center;padding-block:58px}
+.logo{display:inline-flex;gap:18px;align-items:center;border:5px solid #fffc;border-radius:14px;padding:8px 26px;font:700 50px T;letter-spacing:.02em}
+h1{font-size:160px;line-height:.98;margin:32px 0 28px}
+header p{font-size:43px;line-height:1.35;color:#ffffffd9;max-width:1180px}
+header .by{font-size:33px;margin-top:28px;color:#ffffffb3}
+header img{width:100%;border-radius:20px;display:block}
+.rule{background:#f1f3f5}
+.rt{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:end;margin-bottom:92px}
+.rt h2{margin:0}
+.g{position:relative;display:grid;grid-template-columns:30fr 40fr 30fr;gap:8px;height:54px}
+.g i{display:block}.g i:first-child{background:#bfe3cf;border-radius:27px 0 0 27px}.g i:nth-child(2){background:#d3d9df}.g i:nth-child(3){background:#f6cdb1;border-radius:0 27px 27px 0}
+.mid{position:absolute;left:50%;top:-22px;bottom:-22px;width:7px;margin-left:-3px;background:#15191e}
+.pt{position:absolute;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;border:13px solid #fff;box-shadow:0 0 0 3px #15191e55}
+.lb{position:absolute;bottom:72px;transform:translateX(-50%);white-space:nowrap;font-size:31px}
+.lb b{font:700 40px T}
+.z{display:grid;grid-template-columns:30fr 40fr 30fr;gap:8px;margin-top:34px;text-align:center}
+.z b{display:inline-block;font:700 42px T;color:#fff;border-radius:10px;padding:6px 24px;margin-bottom:8px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.shots img{width:100%;aspect-ratio:16/8.7;object-fit:cover;object-position:top;display:block;border:3px solid #d7dce1;border-radius:14px;margin-bottom:18px}
+.two{display:grid;grid-template-columns:1.12fr 1fr;gap:90px;background:#0b57b7;color:#fff;flex:1}
+.two svg{width:88%;display:block}
+ol{list-style:none;padding:0;display:grid;gap:14px}
+ol li,.why p{text-wrap:balance}ol li{display:grid;grid-template-columns:64px 1fr;gap:24px}
+ol .n{font-size:40px;width:64px;height:64px;border-radius:50%;background:#fff;color:#0b57b7;display:grid;place-items:center}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:52px}
+.why p{font-size:31px}
+footer{background:#15191e;color:#fff;padding-block:34px}
+.st{display:flex;justify-content:space-between;gap:30px;font-size:29px;color:#ffffffb8}.st b{display:block;font:700 42px T;color:#fff}
+small{display:block;margin-top:20px;font-size:21px;line-height:1.4;color:#ffffffa8}
+</style></head><body>
+<header><div><span class="logo"><span>AUTO</span><span lang="ar" style="font:400 54px/1 'Segoe UI',Arial">تونس</span><span>PRIX</span></span>
+<h1>Is this car really worth its price?</h1>
+<p>AutoPrix is a used-car marketplace for Tunisia, built with Next.js. Every listing shows the seller’s price beside a price estimated by a machine learning model.</p>
+<p class="by">Yassin Behi · ITBS · 2026</p></div>
+<img src="images/hero-card.png" alt=""></header>
+
+<section class="rule"><div class="rt"><h2>One gauge turns two prices<br>into a verdict</h2>
+<p>Gap = (seller’s price − estimated price) ÷ estimated price. The estimate sits in the middle; the dot is the seller. Beyond 20% either way, the verdict changes.</p></div>
+<div class="g"><i></i><i></i><i></i><span class="mid"></span>
+<span class="pt" style="left:12.1%;background:#0d7040"></span><span class="lb" style="left:12.1%">Range Rover Evoque 2012 <b>−37.9%</b></span>
+<span class="pt" style="left:36.4%;background:#46515d"></span><span class="lb" style="left:36.4%">Renault Megane 2020 <b>−13.6%</b></span>
+<span class="pt" style="left:89%;background:#a8430a"></span><span class="lb" style="left:86%">Citroën DS3 2014 <b>+39%</b></span></div>
+<div class="z"><div><b style="background:#0d7040">Good deal</b><br>below −20%</div><div><b style="background:#46515d">Fair price</b><br>from −20% to +20%</div><div><b style="background:#a8430a">Overpriced</b><br>above +20%</div></div></section>
+
+<section><h2>Browse, judge, sell: the verdict follows the user</h2><div class="shots">
+<div><img src="images/list.jpg" alt=""><h3>Browse</h3><p>Filter by make, price, year, mileage or verdict. Each card carries its own gauge.</p></div>
+<div><img src="images/detail.jpg" alt=""><h3>Judge</h3><p>Both prices, the gap and a plain-language explanation, with similar cars to compare.</p></div>
+<div><img src="images/form.jpg" alt=""><h3>Sell</h3><p>Describe the car, get an estimate, then watch the verdict move as you type your price.</p></div></div></section>
+
+<section class="two"><div><h2>The browser never talks to the model</h2>
+<svg viewBox="0 30 1020 500" font-family="B" fill="#fff" text-anchor="middle"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>
+<g fill="none" stroke="#fff" stroke-width="5" marker-end="url(#a)" marker-start="url(#a)"><path d="M232 280H368"/><path d="M682 215L768 138"/><path d="M682 345L768 422"/></g>
+<rect x="4" y="195" width="222" height="170" rx="16" fill="#08428c"/><text x="115" y="272" font-family="T" font-weight="700" font-size="40">Browser</text><text x="115" y="317" font-size="28">React pages</text>
+<rect x="376" y="150" width="300" height="260" rx="16" fill="#fff"/><g fill="#15191e"><text x="526" y="222" font-family="T" font-weight="700" font-size="48">Next.js server</text><text x="526" y="274" font-size="28">Pages and actions</text><text x="526" y="314" font-size="28">Login check</text><text x="526" y="354" font-size="28">Zod validation</text></g>
+<rect x="776" y="40" width="240" height="170" rx="16" fill="#08428c"/><text x="896" y="117" font-family="T" font-weight="700" font-size="40">PostgreSQL</text><text x="896" y="162" font-size="28">via Prisma</text>
+<rect x="776" y="350" width="240" height="170" rx="16" fill="#08428c"/><text x="896" y="427" font-family="T" font-weight="700" font-size="40">FastAPI</text><text x="896" y="472" font-size="28">Ridge model v2.2</text>
+<text x="650" y="462" font-size="28">5 s maximum</text></svg></div>
+<div><h2>Publishing a listing</h2><ol>
+<li><span class="n">1</span><span>The seller enters seven characteristics and requests an estimate.</span></li>
+<li><span class="n">2</span><span>The Next.js server calls the model and shows the estimated price.</span></li>
+<li><span class="n">3</span><span>On “Publish”, the server checks the login and validates every field.</span></li>
+<li><span class="n">4</span><span>It asks the model again: a price sent by the browser could be forged.</span></li>
+<li><span class="n">5</span><span>Listing, vehicle, estimate and photos are saved in one transaction.</span></li></ol></div></section>
+
+<section><h2>Built to be trusted</h2><div class="why">
+<div><h3>Survives an outage</h3><p>If the model does not answer, the listing is still published, marked “estimate unavailable”.</p></div>
+<div><h3>No contradictions</h3><p>The badge is never stored. It is computed from the saved prices, confidence and threshold.</p></div>
+<div><h3>Private by design</h3><p>Photos are re-encoded, which erases GPS data. Only the owner can edit a listing.</p></div>
+<div><h3>Honest about limits</h3><p>Mean error is 8,928 TND, and the car’s condition is unknown. When confidence is low, there is no verdict.</p></div></div></section>
+
+<footer><div class="st"><span><b>Next.js 16.5</b>Pages and server</span><span><b>React 19.3</b>Interface</span><span><b>TypeScript 5.9</b>Language</span><span><b>Tailwind 4.3</b>Styles</span><span><b>Prisma 7.10</b>Data access</span><span><b>PostgreSQL 18.7</b>Database</span><span><b>Auth.js 4.24</b>Login</span><span><b>Vitest 5.1</b>35 tests passing</span></div>
+<small>Screenshots of the running site, whose interface is in French, with demonstration listings. Photos show the same model, not the car for sale; from Wikimedia Commons, resized: Renault Megane by Alexander Migl, Mitsubishi L200 and Peugeot 3008 by Vauxford, Citroën DS3 by Damian B Oh (CC BY-SA 4.0); Range Rover Evoque by Navigator84, Peugeot 207 by Thomas doerfer, Fiat Doblo by Mr.choppers (CC BY-SA 3.0).</small></footer>
+</body></html>

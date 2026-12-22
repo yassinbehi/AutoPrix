@@ -1,0 +1,131 @@
+﻿brand,model,year,mileage_km,fuel,transmission,fiscal_power,price_tnd,source,ratio_prix_modele,motif
+Peugeot,404,1977.0,300000.0,Diesel,Manual,8.0,6000.0,kaggle,0.4,année < 1980
+Citroën,2CV,1979.0,79000.0,Petrol,Manual,3.0,15000.0,kaggle,0.67,année < 1980
+Citroën,DS,1974.0,29000.0,Petrol,Manual,6.0,15000.0,mon_dataset,0.97,année < 1980
+Citroën,DS,1976.0,20000.0,Petrol,Manual,6.0,15000.0,mon_dataset,0.97,année < 1980
+Citroën,CX,1974.0,20000.0,Petrol,Manual,6.0,15000.0,mon_dataset,1.0,année < 1980
+Peugeot,305,1979.0,,Petrol,Manual,7.0,3498.0,mon_dataset,1.0,année < 1980
+Citroën,DS,1974.0,12000.0,Petrol,Manual,6.0,15000.0,kaggle,0.97,année < 1980
+Renault,R4,1972.0,,Petrol,Manual,5.0,7000.0,kaggle,1.08,année < 1980
+Citroën,DS,1973.0,30000.0,Petrol,Manual,6.0,16000.0,kaggle,1.03,année < 1980
+Citroën,2CV,1979.0,73000.0,Petrol,Manual,3.0,30000.0,mon_dataset,1.33,année < 1980
+Renault,Clio,2012.0,580000.0,Petrol,Manual,5.0,18000.0,mon_dataset,0.5,kilométrage > 500 000
+Peugeot,206,2002.0,600000.0,Diesel,Manual,5.0,23800.0,mon_dataset,1.27,kilométrage > 500 000
+Peugeot,407,2009.0,543000.0,Diesel,Automatic,6.0,24000.0,mon_dataset,1.09,kilométrage > 500 000
+Peugeot,206,2003.0,600000.0,Diesel,Manual,5.0,10500.0,mon_dataset,0.56,kilométrage > 500 000
+Peugeot,Expert,2012.0,509000.0,Diesel,Manual,,17500.0,mon_dataset,0.31,kilométrage > 500 000
+Dacia,Dokker,2012.0,581000.0,Diesel,Manual,5.0,22700.0,kaggle,0.72,kilométrage > 500 000
+Mitsubishi,Pajero,2004.0,518000.0,Diesel,Manual,11.0,62000.0,mon_dataset,1.38,kilométrage > 500 000
+Renault,Clio,2011.0,630000.0,Diesel,Manual,6.0,24000.0,mon_dataset,0.67,kilométrage > 500 000
+Toyota,Land Cruiser,2000.0,510000.0,Diesel,Automatic,,109000.0,mon_dataset,1.59,kilométrage > 500 000
+Mercedes-Benz,Classe E,2007.0,505000.0,Diesel,Automatic,10.0,42000.0,kaggle,0.67,kilométrage > 500 000
+Toyota,Hilux,2007.0,645000.0,Diesel,Manual,,55000.0,mon_dataset,0.39,kilométrage > 500 000
+Mitsubishi,L200,2013.0,680000.0,Diesel,Automatic,10.0,100000.0,mon_dataset,2.7,kilométrage > 500 000
+Toyota,Land Cruiser,1999.0,589000.0,Diesel,Manual,17.0,56500.0,mon_dataset,0.82,kilométrage > 500 000
+Toyota,Land Cruiser,1998.0,590000.0,Diesel,Automatic,,89000.0,mon_dataset,1.3,kilométrage > 500 000
+Audi,A4,2003.0,597945.0,Diesel,Manual,7.0,28000.0,kaggle,0.68,kilométrage > 500 000
+Volkswagen,Passat,2006.0,550000.0,Diesel,Automatic,8.0,37000.0,mon_dataset,1.0,kilométrage > 500 000
+Volkswagen,Vento,1995.0,923555.0,Diesel,Automatic,6.0,11000.0,mon_dataset,1.0,kilométrage > 500 000
+Renault,Symbol,2010.0,760000.0,Petrol,Manual,5.0,17800.0,kaggle,0.6,kilométrage > 500 000
+Renault,Clio,2010.0,600000.0,Petrol,Manual,5.0,18000.0,mon_dataset,0.5,kilométrage > 500 000
+Hyundai,H-1,2007.0,800000.0,Diesel,Manual,10.0,20000.0,kaggle,0.95,kilométrage > 500 000
+Audi,A4,2006.0,654000.0,Diesel,Manual,7.0,29000.0,mon_dataset,0.71,kilométrage > 500 000
+Nissan,Navara,2001.0,800000.0,Diesel,Manual,10.0,22500.0,mon_dataset,0.5,kilométrage > 500 000
+Fiat,Uno,2002.0,519147.0,Petrol,Manual,5.0,11000.0,mon_dataset,1.19,kilométrage > 500 000
+Dacia,Logan,2010.0,800000.0,Diesel,Manual,5.0,13000.0,mon_dataset,0.72,kilométrage > 500 000
+Ford,Focus,2010.0,540000.0,Diesel,,5.0,39800.0,kaggle,1.14,kilométrage > 500 000
+Jeep,Grand Cherokee,1991.0,501000.0,Diesel,Manual,8.0,28000.0,mon_dataset,0.92,kilométrage > 500 000
+Nissan,Qashqai,2010.0,508000.0,Diesel,Manual,6.0,33000.0,kaggle,0.66,kilométrage > 500 000
+Renault,Megane,2010.0,540000.0,Diesel,Manual,6.0,28500.0,kaggle,1.05,kilométrage > 500 000
+Renault,Megane Estate,2010.0,540000.0,Diesel,Manual,6.0,26500.0,kaggle,1.14,kilométrage > 500 000
+Citroën,C4,2010.0,532000.0,Diesel,Manual,6.0,22000.0,mon_dataset,0.78,kilométrage > 500 000
+Hyundai,H-1,2008.0,560000.0,Diesel,Manual,10.0,22000.0,kaggle,1.05,kilométrage > 500 000
+Dacia,Sandero,2013.0,510000.0,Petrol,Manual,5.0,39500.0,kaggle,1.1,kilométrage > 500 000
+Renault,R19,1993.0,540000.0,Petrol,Manual,6.0,11500.0,kaggle,1.42,kilométrage > 500 000
+Mercedes-Benz,190,1994.0,600000.0,Diesel,Manual,7.0,25000.0,mon_dataset,2.0,kilométrage > 500 000
+Renault,R9,1978.0,520000.0,Petrol,Manual,5.0,5000.0,mon_dataset,1.0,kilométrage > 500 000 ; année < 1980
+Renault,Clio,1994.0,260000.0,Petrol,Automatic,5.0,10500.0,kaggle,0.29,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Polo,1997.0,,Petrol,Manual,4.0,8000.0,kaggle,0.28,"prix < 0,3 fois la médiane du modèle"
+Citroën,Jumpy,2000.0,,Diesel,Manual,9.0,15000.0,kaggle,0.26,"prix < 0,3 fois la médiane du modèle"
+Mazda,E2000,2002.0,260000.0,Petrol,Manual,5.0,4800.0,kaggle,0.23,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf 8,2000.0,300000.0,Petrol,Manual,7.0,20000.0,kaggle,0.24,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Transporter,1995.0,,Diesel,Manual,,9000.0,kaggle,0.16,"prix < 0,3 fois la médiane du modèle"
+Renault,Clio,1996.0,,Petrol,Manual,5.0,10500.0,kaggle,0.29,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Passat,1986.0,,,,,4200.0,kaggle,0.11,"prix < 0,3 fois la médiane du modèle"
+Ford,Fiesta,1995.0,,Petrol,Automatic,5.0,3100.0,kaggle,0.11,"prix < 0,3 fois la médiane du modèle"
+Ford,Focus,2000.0,,Petrol,Manual,6.0,9900.0,kaggle,0.28,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,1989.0,,Diesel,Manual,5.0,12000.0,kaggle,0.24,"prix < 0,3 fois la médiane du modèle"
+Renault,Express,1993.0,,Diesel,Manual,,8000.0,kaggle,0.19,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Caddy,2000.0,,Diesel,Manual,8.0,8500.0,kaggle,0.24,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Polo,1985.0,,Petrol,Manual,5.0,4000.0,kaggle,0.14,"prix < 0,3 fois la médiane du modèle"
+BMW,Serie 3,1986.0,,Diesel,Manual,7.0,5500.0,kaggle,0.11,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf 8,1988.0,,Petrol,Automatic,6.0,8900.0,kaggle,0.11,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,1996.0,,Diesel,Manual,4.0,8500.0,kaggle,0.17,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Jetta,1986.0,,Diesel,Manual,5.0,3700.0,kaggle,0.11,"prix < 0,3 fois la médiane du modèle"
+Audi,A3,1999.0,400000.0,Diesel,Manual,,16500.0,kaggle,0.28,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,1988.0,,Diesel,Manual,4.0,9500.0,kaggle,0.19,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,1986.0,,Diesel,Manual,5.0,6000.0,kaggle,0.12,"prix < 0,3 fois la médiane du modèle"
+Toyota,Hilux,1994.0,,Diesel,Manual,10.0,18000.0,kaggle,0.13,"prix < 0,3 fois la médiane du modèle"
+BMW,X3,2007.0,295000.0,Diesel,Automatic,11.0,35000.0,kaggle,0.24,"prix < 0,3 fois la médiane du modèle"
+Renault,Express,1990.0,,Diesel,Manual,6.0,6700.0,kaggle,0.16,"prix < 0,3 fois la médiane du modèle"
+Ford,Fiesta,1985.0,60000.0,Petrol,Manual,4.0,4000.0,kaggle,0.14,"prix < 0,3 fois la médiane du modèle"
+Renault,Clio,1998.0,350000.0,Petrol,Manual,4.0,8500.0,kaggle,0.24,"prix < 0,3 fois la médiane du modèle"
+BMW,X3,2007.0,320000.0,Diesel,Manual,9.0,32000.0,mon_dataset,0.22,"prix < 0,3 fois la médiane du modèle"
+Ford,Fiesta,1998.0,7701.0,Petrol,Manual,5.0,7500.0,mon_dataset,0.27,"prix < 0,3 fois la médiane du modèle"
+Ford,Ranger,2008.0,340000.0,Diesel,Manual,10.0,31000.0,mon_dataset,0.26,"prix < 0,3 fois la médiane du modèle"
+Land Rover,Range Rover,1993.0,300000.0,Diesel,Manual,10.0,24000.0,mon_dataset,0.27,"prix < 0,3 fois la médiane du modèle"
+Mercedes-Benz,Classe C,2002.0,380000.0,Petrol,Manual,9.0,17000.0,mon_dataset,0.28,"prix < 0,3 fois la médiane du modèle"
+Mercedes-Benz,Classe C,1993.0,,Diesel,Manual,9.0,15500.0,mon_dataset,0.26,"prix < 0,3 fois la médiane du modèle"
+Peugeot,Expert,1999.0,,Diesel,Manual,7.0,17000.0,mon_dataset,0.3,"prix < 0,3 fois la médiane du modèle"
+Peugeot,Partner,2000.0,,Diesel,Manual,19.0,8700.0,mon_dataset,0.22,"prix < 0,3 fois la médiane du modèle"
+Renault,Express,1991.0,300000.0,Diesel,Manual,,4500.0,mon_dataset,0.11,"prix < 0,3 fois la médiane du modèle"
+Toyota,Corolla,2013.0,,Diesel,Manual,,19000.0,mon_dataset,0.3,"prix < 0,3 fois la médiane du modèle"
+Ford,Ranger,2009.0,300000.0,Diesel,Manual,10.0,31500.0,kaggle,0.27,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf 8,2007.0,,Diesel,Automatic,6.0,22000.0,mon_dataset,0.27,"prix < 0,3 fois la médiane du modèle"
+Ford,Fiesta,1985.0,30000.0,Petrol,Manual,4.0,4500.0,kaggle,0.16,"prix < 0,3 fois la médiane du modèle"
+Honda,CR-V,2001.0,359000.0,,Manual,10.0,25000.0,kaggle,0.25,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,1994.0,,Diesel,Manual,6.0,13500.0,mon_dataset,0.28,"prix < 0,3 fois la médiane du modèle"
+Ford,Fiesta,1985.0,3000.0,Petrol,Manual,4.0,4500.0,kaggle,0.16,"prix < 0,3 fois la médiane du modèle"
+Volkswagen,Golf,2001.0,125000.0,Diesel,Manual,8.0,13500.0,mon_dataset,0.28,"prix < 0,3 fois la médiane du modèle"
+Peugeot,106,1979.0,120000.0,Petrol,Manual,5.0,3500.0,kaggle,0.28,"prix < 0,3 fois la médiane du modèle ; année < 1980"
+Toyota,Corolla,2007.0,560000.0,Petrol,Manual,6.0,18000.0,kaggle,0.28,"prix < 0,3 fois la médiane du modèle ; kilométrage > 500 000"
+Mitsubishi,L200,2022.0,53000.0,Diesel,Automatic,8.0,140000.0,kaggle,3.78,prix > 3 fois la médiane du modèle
+Jeep,Wrangler,2022.0,42500.0,Hybrid,Automatic,17.0,229000.0,mon_dataset,3.37,prix > 3 fois la médiane du modèle
+Volkswagen,Golf,2022.0,160000.0,Petrol,Manual,6.0,160000.0,mon_dataset,3.27,prix > 3 fois la médiane du modèle
+Renault,Kangoo,2021.0,112000.0,Diesel,Manual,5.0,48000.0,mon_dataset,3.2,prix > 3 fois la médiane du modèle
+Renault,Kangoo,2021.0,155000.0,Diesel,Manual,5.0,62000.0,mon_dataset,4.13,prix > 3 fois la médiane du modèle
+Opel,Corsa,2022.0,89500.0,Petrol,Manual,5.0,54000.0,kaggle,3.6,prix > 3 fois la médiane du modèle
+Citroën,C5,2023.0,38000.0,Petrol,,,103000.0,mon_dataset,3.4,prix > 3 fois la médiane du modèle
+Renault,Megane,2017.0,42000.0,Petrol,Automatic,,90000.0,kaggle,3.3,prix > 3 fois la médiane du modèle
+Mitsubishi,L200,2021.0,25000.0,Diesel,Automatic,8.0,155000.0,kaggle,4.19,prix > 3 fois la médiane du modèle
+Mercedes-Benz,Classe C Coupe,2025.0,10600.0,Hybrid,Automatic,11.0,225000.0,kaggle,3.69,prix > 3 fois la médiane du modèle
+Mercedes-Benz,Classe C,2023.0,47000.0,Hybrid,Automatic,11.0,189000.0,mon_dataset,3.15,prix > 3 fois la médiane du modèle
+BMW,Serie 5,2023.0,50000.0,Petrol,Automatic,10.0,240000.0,kaggle,3.64,prix > 3 fois la médiane du modèle
+Citroën,DS,2024.0,40000.0,Hybrid,Automatic,12.0,198000.0,mon_dataset,12.77,prix > 3 fois la médiane du modèle
+Dacia,Logan,2022.0,135000.0,Diesel,Automatic,5.0,58000.0,kaggle,3.22,prix > 3 fois la médiane du modèle
+Porsche,Cayenne,2021.0,30000.0,Hybrid,Automatic,22.0,380000.0,kaggle,3.31,prix > 3 fois la médiane du modèle ; prix > 300 000 TND ; puissance >= 20 CV
+BMW,X5,2025.0,18341.0,Hybrid,Automatic,,335000.0,mon_dataset,2.33,prix > 300 000 TND
+Mercedes-Benz,Classe GLC,2023.0,26000.0,Hybrid,Automatic,,388000.0,mon_dataset,2.47,prix > 300 000 TND
+Mercedes-Benz,Classe GLE,2025.0,35000.0,Hybrid,Automatic,,325000.0,mon_dataset,1.09,prix > 300 000 TND
+Mercedes-Benz,Classe GLE,2025.0,17000.0,Hybrid,Automatic,15.0,328000.0,mon_dataset,1.1,prix > 300 000 TND
+BMW,M,2025.0,,Hybrid,Automatic,,510000.0,mon_dataset,1.87,prix > 300 000 TND
+Mercedes-Benz,Classe CLC,2025.0,18000.0,Hybrid,Automatic,,415000.0,mon_dataset,1.8,prix > 300 000 TND
+Porsche,Cayenne,2007.0,230000.0,Petrol,Automatic,21.0,57000.0,kaggle,0.5,puissance >= 20 CV
+Volkswagen,Touareg,2006.0,400000.0,Diesel,Automatic,24.0,36000.0,kaggle,0.95,puissance >= 20 CV
+Mazda,CX-9,2014.0,120000.0,Petrol,Automatic,20.0,48000.0,kaggle,1.0,puissance >= 20 CV
+BMW,Serie 3,2008.0,200000.0,Petrol,Automatic,20.0,49000.0,mon_dataset,0.94,puissance >= 20 CV
+BMW,X6,2012.0,200000.0,Diesel,Automatic,21.0,75000.0,mon_dataset,0.83,puissance >= 20 CV
+SEAT,Leon ST,2021.0,18000.0,Petrol,Automatic,21.0,81000.0,mon_dataset,1.27,puissance >= 20 CV
+Porsche,Panamera,2012.0,15600.0,Petrol,Automatic,20.0,89000.0,kaggle,1.0,puissance >= 20 CV
+Mazda,CX-9,2011.0,269888.0,Petrol,Automatic,20.0,36000.0,mon_dataset,0.75,puissance >= 20 CV
+Mazda,CX-9,2010.0,337500.0,Petrol,Automatic,20.0,40000.0,kaggle,0.83,puissance >= 20 CV
+BMW,X6,2012.0,238000.0,Diesel,Automatic,21.0,70000.0,kaggle,0.78,puissance >= 20 CV
+Porsche,Cayenne,2013.0,236000.0,Petrol,Automatic,21.0,129900.0,kaggle,1.13,puissance >= 20 CV
+Porsche,Cayenne,2008.0,180000.0,Petrol,Automatic,21.0,60000.0,kaggle,0.52,puissance >= 20 CV
+Mitsubishi,Canter,2006.0,,Petrol,Manual,25.0,15000.0,mon_dataset,0.44,puissance >= 20 CV
+Porsche,Cayenne,2009.0,150000.0,Petrol,Automatic,21.0,80000.0,kaggle,0.7,puissance >= 20 CV
+Porsche,Cayenne,2022.0,59800.0,Hybrid,Automatic,22.0,279900.0,mon_dataset,2.43,puissance >= 20 CV
+Porsche,Cayenne,2011.0,211000.0,Petrol,Automatic,21.0,85000.0,mon_dataset,0.74,puissance >= 20 CV
+Mercedes-Benz,Classe E,2012.0,190000.0,Petrol,Automatic,20.0,72000.0,kaggle,1.14,puissance >= 20 CV
+Citroën,Jumpy,2019.0,160000.0,Diesel,Automatic,20.0,46000.0,mon_dataset,0.79,puissance >= 20 CV
+Mercedes-Benz,Classe CLA,2018.0,20000.0,Diesel,Automatic,21.0,45000.0,mon_dataset,0.45,puissance >= 20 CV

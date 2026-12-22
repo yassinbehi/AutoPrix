@@ -1,0 +1,19 @@
+# Base PostgreSQL de développement. Démarrer : docker compose up -d
+name: autoprix-v2
+services:
+  db:
+    image: postgres:18.7-alpine
+    environment:
+      POSTGRES_USER: autoprix
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?à définir dans .env}
+      POSTGRES_DB: autoprix
+    ports:
+      - "127.0.0.1:5433:5432" # accessible depuis cet ordinateur seulement
+    volumes:
+      - donnees:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U autoprix"]
+      interval: 2s
+      retries: 30
+volumes:
+  donnees:

@@ -1,0 +1,170 @@
+// Schéma de la base AutoPrix, d'après le diagramme de classes.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Utilisateur {
+  id              Int       @id @default(autoincrement())
+  nom             String
+  email           String    @unique
+  motDePasseHache String
+  dateCreation    DateTime  @default(now())
+  emailVerifie    DateTime? // date de vérification de l'adresse ; vide tant que le lien n'a pas été ouvert
+  versionSession  Int       @default(0) // augmentée pour déconnecter toutes les sessions
+  estAdmin        Boolean   @default(false) // donné seulement en ligne de commande : npm run admin
+  suspendu        DateTime? // compte suspendu par un administrateur : pas de connexion, annonces cachées
+  annonces        Annonce[]
+  jetons          JetonCompte[]
+  revelations     RevelationTelephone[]
+}
+
+// Lien envoyé par e-mail. Seul le hachage SHA-256 est gardé : une fuite de la base ne donne aucun lien valable.
+model JetonCompte {
+  id            Int         @id @default(autoincrement())
+  utilisateurId Int
+  utilisateur   Utilisateur @relation(fields: [utilisateurId], references: [id], onDelete: Cascade)
+  type          String // verification ou reinitialisation
+  hache         String      @unique
+  expire        DateTime
+  dateCreation  DateTime    @default(now())
+
+  @@index([utilisateurId, type])
+}
+
+// Chaque numéro affiché : sert à la limite par heure et garde une trace.
+model RevelationTelephone {
+  id            Int         @id @default(autoincrement())
+  utilisateurId Int
+  utilisateur   Utilisateur @relation(fields: [utilisateurId], references: [id], onDelete: Cascade)
+  annonceId     Int
+  annonce       Annonce     @relation(fields: [annonceId], references: [id], onDelete: Cascade)
+  date          DateTime    @default(now())
+
+  @@index([utilisateurId, date])
+}
+
+// Ce que font les administrateurs. Garde l'e-mail de l'administrateur : la trace reste si son compte disparaît.
+model ActionAdmin {
+  id         Int      @id @default(autoincrement())
+  adminId    Int?
+  adminEmail String
+  action     String // masquer, afficher, supprimer_annonce, suspendre, reactiver, supprimer_compte, reestimer
+  cible      String // « annonce 12 », « utilisateur 3 »...
+  details    String?
+  date       DateTime @default(now())
+
+  @@index([date])
+}
+
+// Limites de fréquence : un compteur par clé (action + IP ou utilisateur) et par fenêtre de temps.
+model CompteurLimite {
+  cle    String
+  debut  DateTime
+  compte Int
+
+  @@id([cle, debut])
+}
+
+// Échecs de connexion récents, par e-mail : ralentissent les essais sans bloquer le compte pour de bon.
+model EchecConnexion {
+  email   String   @id
+  echecs  Int
+  dernier DateTime
+}
+
+model Annonce {
+  id            Int         @id @default(autoincrement())
+  titre         String
+  description   String
+  prixVendeur   Int // en TND
+  telephone     String? // 8 chiffres ; vide pour les annonces de démonstration
+  dateCreation  DateTime    @default(now())
+  estDemo       Boolean     @default(false)
+  gouvernorat   String? // vide pour les annonces de démonstration
+  masquee       DateTime? // cachée par un administrateur (modération) ; le vendeur la voit encore
+  raisonMasquage String?
+  // En ligne jusqu'à cette date ; le vendeur peut la repousser (lib/limites.ts : DUREE_ANNONCE_JOURS)
+  dateExpiration DateTime   @default(dbgenerated("(CURRENT_TIMESTAMP + '60 days'::interval)"))
+  utilisateurId Int
+  utilisateur   Utilisateur @relation(fields: [utilisateurId], references: [id], onDelete: Cascade)
+  vehicule      Vehicule?
+  estimation    Estimation?
+  photos        Photo[]
+  revelations   RevelationTelephone[]
+
+  @@index([prixVendeur])
+  @@index([dateExpiration])
+  @@index([utilisateurId])
+  @@index([gouvernorat])
+}
+
+// Image WebP déjà réduite (lib/photos.ts). Dans la base : elle est créée et effacée avec son annonce.
+model Photo {
+  id        Int     @id @default(autoincrement())
+  annonceId Int
+  annonce   Annonce @relation(fields: [annonceId], references: [id], onDelete: Cascade)
+  ordre     Int // 0 : photo principale
+  contenu   Bytes
+  credit    String? // auteur et licence, pour les photos d'illustration seulement
+  source    String? // page d'origine de la photo
+
+  @@unique([annonceId, ordre])
+}
+
+// Relation 1-1 : la clé primaire est celle de l'annonce, donc un seul véhicule par annonce.
+model Vehicule {
+  annonceId        Int     @id
+  annonce          Annonce @relation(fields: [annonceId], references: [id], onDelete: Cascade)
+  marque           String
+  modele           String
+  annee            Int
+  kilometrage      Int
+  carburant        String // valeurs de l'API : Petrol, Diesel, Hybrid, Electric
+  boite            String // valeurs de l'API : Manual, Automatic
+  puissanceFiscale Int
+
+  @@index([marque, modele]) // sert aussi au filtre sur la marque seule
+  @@index([annee])
+  @@index([carburant])
+  @@index([boite])
+}
+
+// Relation 0..1 : même principe. Valeurs figées à la création de l'annonce.
+model Estimation {
+  annonceId       Int       @id
+  annonce         Annonce   @relation(fields: [annonceId], references: [id], onDelete: Cascade)
+  disponible      Boolean
+  prixEstime      Int? // en TND, vide si indisponible
+  raison          String? // pourquoi aucun prix n'est donné
+  confiance       String? // normale ou faible
+  raisonConfiance String?
+  seuilBadgePct   Float? // vide si l'API n'a pas répondu
+  dateEstimation  DateTime  @default(now())
+  modeleMLId      Int? // vide si l'API n'a pas répondu
+  modeleML        ModeleML? @relation(fields: [modeleMLId], references: [id])
+}
+
+model ModeleML {
+  id               Int          @id @default(autoincrement())
+  version          String       @unique
+  algorithme       String
+  mae              Int // en TND
+  rmse             Int // en TND
+  r2               Float
+  erreurMedianePct Float? // erreur relative médiane sur le test, en %
+  dateEntrainement DateTime     @db.Date
+  estimations      Estimation[]
+}
+
+// Aucune table n'utilise cette énumération : le badge est calculé, jamais stocké.
+enum Badge {
+  BONNE_AFFAIRE
+  PRIX_CORRECT
+  SUREVALUE
+}

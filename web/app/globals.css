@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* Charte AutoPrix. Les pages n'utilisent que ces noms, jamais une couleur directe. */
+@theme {
+  --font-sans: var(--police-texte), system-ui, sans-serif;
+  --font-titre: var(--police-titre), var(--police-texte), system-ui, sans-serif;
+
+  --color-encre: #15191e; /* noir des plaques tunisiennes */
+  --color-gris: #55606c; /* texte secondaire */
+  --color-trait: #d7dce1;
+  --color-contour: #87919c; /* bord des champs de saisie */
+  --color-fond: #f1f3f5;
+  --color-bleu: #0b57b7; /* bleu de Sidi Bou Saïd : liens et actions */
+  --color-bleu-fonce: #08428c;
+  --color-bleu-pale: #e6effa;
+
+  /* Verdicts de prix : ces couleurs ne servent à rien d'autre */
+  --color-affaire: #0d7040;
+  --color-affaire-pale: #bfe3cf;
+  --color-correct: #46515d;
+  --color-correct-pale: #d3d9df;
+  --color-cher: #a8430a;
+  --color-cher-pale: #f6cdb1;
+
+  --color-erreur: #b3201c;
+}
+
+@layer base {
+  body {
+    background: var(--color-fond);
+    color: var(--color-encre);
+  }
+  h1, h2, legend {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-bleu);
+    outline-offset: 2px;
+  }
+  header :focus-visible {
+    outline-color: #fff;
+  }
+  button:not(:disabled), select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .bouton {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md bg-bleu px-5 font-semibold text-white transition-colors hover:bg-bleu-fonce disabled:opacity-60;
+  }
+  .bouton-contour {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md border border-contour bg-white px-5 font-semibold transition-colors hover:border-encre disabled:opacity-60;
+  }
+  .lien {
+    @apply text-bleu underline underline-offset-3 hover:text-bleu-fonce;
+  }
+  .panneau {
+    @apply rounded-lg border border-trait bg-white;
+  }
+}
+
+/* Le lien « Voir les annonces » du bandeau défile doucement, sauf si le visiteur a réduit les animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+header :focus-visible, .bandeau a:focus-visible {
+  outline-color: #fff;
+}

@@ -1,0 +1,204 @@
+﻿brand,model,year,mileage_km,fuel,transmission,fiscal_power,price_tnd,source,ratio_prix,motif
+Toyota,Hiace,2000.0,1500.0,Diesel,Manual,10.0,17000.0,mon_dataset,0.22,"kilométrage <= 2 000, année <= 2023"
+Mercedes-Benz,Classe A,2006.0,999.0,Diesel,Automatic,6.0,19000.0,kaggle,0.44,"kilométrage <= 2 000, année <= 2023"
+Toyota,Hiace,2004.0,1000.0,Diesel,Manual,10.0,14000.0,mon_dataset,0.48,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,2009.0,999.0,Diesel,Manual,5.0,13500.0,kaggle,0.55,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,2011.0,1200.0,Diesel,Manual,4.0,16500.0,kaggle,0.59,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,1998.0,1225.0,Petrol,Manual,5.0,8000.0,mon_dataset,0.65,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,1998.0,1222.0,Petrol,Manual,5.0,8000.0,mon_dataset,0.65,"kilométrage <= 2 000, année <= 2023"
+Citroën,C2,2006.0,1222.0,Diesel,Manual,7.0,13998.0,mon_dataset,0.67,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,2016.0,850.0,Diesel,Manual,6.0,24000.0,kaggle,0.69,"kilométrage <= 2 000, année <= 2023"
+Kia,Mohave,2010.0,560.0,Petrol,Automatic,6.0,22400.0,kaggle,0.76,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,LT,2023.0,1100.0,Petrol,Manual,6.0,65000.0,kaggle,0.78,"kilométrage <= 2 000, année <= 2023"
+Toyota,Land Cruiser,1998.0,550.0,Diesel,Manual,14.0,65000.0,kaggle,0.84,"kilométrage <= 2 000, année <= 2023"
+Ford,Fiesta,2017.0,1000.0,Petrol,Manual,5.0,30500.0,mon_dataset,0.91,"kilométrage <= 2 000, année <= 2023"
+Kia,Rio,2016.0,2000.0,Petrol,Manual,5.0,36000.0,mon_dataset,0.95,"kilométrage <= 2 000, année <= 2023"
+Opel,Corsa,2000.0,1000.0,Petrol,Manual,4.0,11800.0,mon_dataset,0.96,"kilométrage <= 2 000, année <= 2023"
+Citroën,C5,2010.0,1234.0,Diesel,Manual,6.0,26000.0,kaggle,0.96,"kilométrage <= 2 000, année <= 2023"
+Renault,Clio,2002.0,1000.0,Petrol,Manual,4.0,18000.0,kaggle,0.97,"kilométrage <= 2 000, année <= 2023"
+Mercedes-Benz,Classe E,2007.0,505.0,Diesel,Automatic,10.0,42000.0,kaggle,0.98,"kilométrage <= 2 000, année <= 2023"
+Dongfeng,S50,2020.0,1000.0,Petrol,Manual,6.0,41500.0,kaggle,0.98,"kilométrage <= 2 000, année <= 2023"
+Fiat,Punto,2000.0,2000.0,Petrol,Manual,4.0,13000.0,mon_dataset,1.02,"kilométrage <= 2 000, année <= 2023"
+SsangYong,Tivoli,2018.0,1785.0,Petrol,Automatic,,53500.0,mon_dataset,1.07,"kilométrage <= 2 000, année <= 2023"
+Alfa Romeo,Mito,2010.0,1000.0,Petrol,Manual,5.0,26000.0,mon_dataset,1.08,"kilométrage <= 2 000, année <= 2023"
+Opel,Corsa,2000.0,2000.0,Petrol,Manual,4.0,13500.0,kaggle,1.14,"kilométrage <= 2 000, année <= 2023"
+Volkswagen,Polo,2005.0,1000.0,Petrol,Manual,5.0,26800.0,mon_dataset,1.3,"kilométrage <= 2 000, année <= 2023"
+Chevrolet,Captiva,2007.0,1000.0,Diesel,Manual,9.0,25000.0,mon_dataset,1.45,"kilométrage <= 2 000, année <= 2023"
+BYD,F1,2020.0,1000.0,Petrol,Automatic,6.0,16500.0,mon_dataset,,"kilométrage <= 2 000, année <= 2023"
+Hyundai,H-1,2006.0,999999.0,Diesel,Manual,10.0,13000.0,kaggle,0.52,kilométrage factice
+Volkswagen,Transporter,1993.0,99999.0,Diesel,Manual,8.0,8500.0,kaggle,0.77,kilométrage factice
+Peugeot,308,2016.0,1111.0,Petrol,Manual,5.0,27499.0,kaggle,0.77,kilométrage factice
+Volkswagen,Transporter,1993.0,99999.0,Diesel,Manual,7.0,9000.0,kaggle,0.82,kilométrage factice
+Volkswagen,Golf 3,1993.0,999999.0,Petrol,Manual,6.0,12500.0,kaggle,1.39,kilométrage factice
+Audi,Q3,2019.0,123456.0,Petrol,Automatic,8.0,143000.0,kaggle,1.64,kilométrage factice
+Isuzu,Landwind,1993.0,555555.0,Diesel,Manual,9.0,16500.0,kaggle,,kilométrage factice
+Fiat,Fiorino,2024.0,160000.0,Diesel,Manual,5.0,24000.0,kaggle,0.62,plus de 60 000 km par an
+Peugeot,Expert,2022.0,391000.0,Diesel,Manual,9.0,47000.0,kaggle,0.8,plus de 60 000 km par an
+Peugeot,Partner,2021.0,363000.0,Diesel,Manual,5.0,38000.0,kaggle,0.82,plus de 60 000 km par an
+SEAT,Ibiza,2013.0,875000.0,Diesel,Manual,6.0,24000.0,mon_dataset,0.85,plus de 60 000 km par an
+Hyundai,i10,2022.0,820000.0,Petrol,Manual,5.0,36000.0,kaggle,0.87,plus de 60 000 km par an
+Volkswagen,Golf 8,2024.0,160000.0,Hybrid,Automatic,8.0,86000.0,kaggle,1.0,plus de 60 000 km par an
+Škoda,Fabia,2021.0,400000.0,Petrol,Manual,4.0,42000.0,kaggle,1.0,plus de 60 000 km par an
+Renault,Express,2024.0,160000.0,Diesel,Manual,5.0,48000.0,kaggle,1.07,plus de 60 000 km par an
+Suzuki,Jimny,2026.0,62000.0,Diesel,Manual,7.0,81000.0,kaggle,2.12,plus de 60 000 km par an
+Peugeot,3008,2020.0,95000.0,Diesel,Automatic,6.0,11111.0,kaggle,0.16,prix factice
+Volkswagen,Golf 7,2019.0,,Diesel,Automatic,6.0,11111.0,kaggle,0.19,prix factice
+Kia,Rio,2021.0,59000.0,Petrol,Manual,5.0,9999.0,kaggle,0.19,prix factice
+Mitsubishi,L200,2010.0,,Diesel,Manual,10.0,9999.0,kaggle,0.19,prix factice
+Volkswagen,Golf 7,2013.0,,Petrol,Automatic,5.0,11111.0,kaggle,0.23,prix factice
+Mazda,CX-5,2017.0,198000.0,Petrol,Automatic,9.0,9999.0,kaggle,0.24,prix factice
+Kia,Rio,2019.0,140000.0,Petrol,Manual,5.0,12345.0,kaggle,0.26,prix factice
+Hyundai,Elantra,2017.0,12577.0,Petrol,Automatic,7.0,12345.0,kaggle,0.28,prix factice
+Volkswagen,Scirocco,2010.0,11111.0,Petrol,,,11111.0,kaggle,0.33,prix factice
+Ford,Fiesta,2016.0,,Petrol,Automatic,5.0,11111.0,kaggle,0.33,prix factice
+Citroën,C5,2012.0,,Petrol,Automatic,9.0,11111.0,kaggle,0.41,prix factice
+Volkswagen,Polo,2008.0,,Petrol,Manual,5.0,12345.0,kaggle,0.53,prix factice
+Citroën,Berlingo,2006.0,,Diesel,Manual,6.0,11111.0,kaggle,0.53,prix factice
+Citroën,Jumpy,2007.0,12345.0,Diesel,Manual,8.0,12345.0,kaggle,0.57,prix factice
+Peugeot,406,2002.0,300000.0,Diesel,Manual,6.0,11111.0,kaggle,0.67,prix factice
+Volkswagen,Golf 6,2011.0,269000.0,Petrol,Manual,7.0,33333.0,kaggle,0.9,prix factice
+Opel,Corsa,1999.0,1234.0,Petrol,Manual,4.0,12345.0,kaggle,1.12,prix factice
+Peugeot,306,1995.0,,Diesel,Manual,4.0,11111.0,kaggle,1.17,prix factice
+Kia,Sportage,2022.0,61000.0,Petrol,Automatic,10.0,111111.0,kaggle,1.19,prix factice
+Isuzu,D-MAX,2023.0,90000.0,Diesel,Manual,8.0,111111.0,kaggle,1.63,prix factice
+Citroën,C4 Cactus,2022.0,130000.0,Diesel,Automatic,7.0,123456.0,kaggle,2.63,prix factice
+Renault,Megane Estate,2020.0,205000.0,Petrol,Manual,7.0,123456.0,kaggle,2.74,prix factice
+Citroën,C5,2020.0,70000.0,Diesel,Automatic,7.0,123456.0,kaggle,2.81,prix factice
+Mitsubishi,L200,2011.0,,Diesel,Manual,10.0,111111.0,kaggle,3.0,prix factice
+Fiat,Panda,2022.0,87000.0,Petrol,Automatic,4.0,111111.0,kaggle,3.09,prix factice
+Citroën,DS5,2015.0,167000.0,Petrol,Automatic,9.0,111111.0,kaggle,3.17,prix factice
+Renault,Symbol,2017.0,11111.0,Petrol,Manual,5.0,111111.0,kaggle,3.22,prix factice
+Audi,Q7,2009.0,27000.0,Diesel,Automatic,16.0,123456.0,kaggle,3.25,prix factice
+Citroën,C4,2016.0,210000.0,Petrol,Manual,6.0,123456.0,kaggle,4.12,prix factice
+Peugeot,308 SW,2012.0,195000.0,Petrol,Manual,6.0,111111.0,kaggle,4.24,prix factice
+Renault,Symbol,2010.0,123456.0,Petrol,Manual,5.0,123456.0,kaggle,4.94,prix factice
+Citroën,Jumper,2008.0,,Diesel,Automatic,7.0,111111.0,kaggle,5.05,prix factice
+Peugeot,207,2013.0,200000.0,Petrol,Automatic,7.0,123456.0,kaggle,5.14,prix factice
+Citroën,C15,2000.0,,Diesel,Automatic,6.0,123456.0,kaggle,10.29,prix factice
+Land Rover,Range Rover Sport,2015.0,15000.0,Petrol,Automatic,20.0,3300.0,kaggle,0.04,prix incohérent avec la marque
+Fiat,Pinto,2006.0,300000.0,Petrol,Manual,4.0,3000.0,kaggle,0.18,prix incohérent avec la marque
+Toyota,Corolla,2014.0,600.0,Diesel,Manual,7.0,199999.0,kaggle,5.97,prix incohérent avec la marque
+Citroën,Jumpy,2007.0,70000.0,Diesel,Automatic,5.0,140000.0,mon_dataset,6.59,prix incohérent avec la marque
+Toyota,Yaris Verso,2019.0,,Petrol,Manual,,440000.0,kaggle,6.77,prix incohérent avec la marque
+Chevrolet,Silverado,2020.0,45000.0,Petrol,Automatic,,300000.0,kaggle,9.84,prix incohérent avec la marque
+Mercedes-Benz,Classe C,1996.0,218000.0,Diesel,Automatic,7.0,340000.0,kaggle,14.78,prix incohérent avec la marque
+Volkswagen,Beetle,2000.0,270000.0,Petrol,Automatic,,270000.0,kaggle,18.0,prix incohérent avec la marque
+Citroën,XM,1995.0,,Petrol,Manual,9.0,135000.0,kaggle,22.5,prix incohérent avec la marque
+Isuzu,D-MAX,2015.0,50000.0,Diesel,Manual,11.0,6500.0,kaggle,0.09,prix incohérent avec le même modèle
+Mercedes-Benz,Classe C,2023.0,22000.0,Hybrid,Automatic,11.0,21111.0,kaggle,0.14,prix incohérent avec le même modèle
+Peugeot,308 SW,2022.0,84000.0,Hybrid,Automatic,8.0,11000.0,mon_dataset,0.21,prix incohérent avec le même modèle
+Renault,Clio,2022.0,148000.0,Petrol,Manual,,10000.0,mon_dataset,0.23,prix incohérent avec le même modèle
+Renault,Clio,2007.0,850.0,Petrol,Manual,5.0,6300.0,kaggle,0.27,prix incohérent avec le même modèle
+Chery,Tiggo,2025.0,30000.0,,Automatic,,14000.0,kaggle,0.28,prix incohérent avec le même modèle
+Nissan,Juke,2024.0,68000.0,Petrol,Automatic,6.0,25000.0,kaggle,0.31,prix incohérent avec le même modèle
+Ford,Fiesta,2014.0,,Petrol,Automatic,5.0,10000.0,mon_dataset,0.33,prix incohérent avec le même modèle
+MG,GT,2024.0,35000.0,Petrol,Automatic,9.0,25000.0,kaggle,0.33,prix incohérent avec le même modèle
+Fiat,Fiorino,2022.0,93000.0,Diesel,Manual,5.0,13000.0,kaggle,0.35,prix incohérent avec le même modèle
+Fiat,Doblo,2024.0,67000.0,Diesel,Manual,5.0,15000.0,mon_dataset,0.36,prix incohérent avec le même modèle
+Opel,Corsa,2001.0,,Petrol,Manual,5.0,4499.0,mon_dataset,0.36,prix incohérent avec le même modèle
+Peugeot,205,1990.0,300000.0,Petrol,Manual,6.0,3000.0,mon_dataset,0.38,prix incohérent avec le même modèle
+Renault,Express,2024.0,,Diesel,Manual,5.0,18000.0,mon_dataset,0.38,prix incohérent avec le même modèle
+Renault,Express,2024.0,80000.0,Diesel,Manual,5.0,18000.0,kaggle,0.38,prix incohérent avec le même modèle
+Opel,Astra,1999.0,814.0,Diesel,Automatic,5.0,6500.0,kaggle,0.39,prix incohérent avec le même modèle
+Volkswagen,Caddy,2021.0,189000.0,Diesel,Manual,7.0,157000.0,mon_dataset,2.6,prix incohérent avec le même modèle
+Isuzu,D-MAX,2013.0,270000.0,Diesel,Manual,8.0,199000.0,mon_dataset,2.62,prix incohérent avec le même modèle
+Volkswagen,Tiguan,2014.0,120000.0,Diesel,Automatic,9.0,160000.0,mon_dataset,2.76,prix incohérent avec le même modèle
+Citroën,C4,2012.0,230000.0,Diesel,Manual,6.0,111000.0,mon_dataset,3.96,prix incohérent avec le même modèle
+Ford,EcoSport,2021.0,260000.0,Petrol,Automatic,4.0,460000.0,kaggle,7.54,prix incohérent avec le même modèle
+Peugeot,308,2019.0,130000.0,Petrol,Manual,6.0,400000.0,kaggle,8.33,prix incohérent avec le même modèle
+Peugeot,208,2015.0,188000.0,Petrol,Manual,5.0,250000.0,kaggle,8.93,prix incohérent avec le même modèle
+SEAT,Ibiza,2021.0,148000.0,Petrol,Manual,4.0,415000.0,kaggle,9.03,prix incohérent avec le même modèle
+Kia,Picanto,2020.0,59000.0,Petrol,Manual,4.0,355000.0,kaggle,9.22,prix incohérent avec le même modèle
+Volkswagen,Golf 7,2013.0,170000.0,Petrol,Manual,5.0,460000.0,kaggle,9.68,prix incohérent avec le même modèle
+Mazda,3,2016.0,,Petrol,Manual,6.0,420000.0,kaggle,9.88,prix incohérent avec le même modèle
+Fiat,Siena,2005.0,238000.0,Petrol,Automatic,5.0,170000.0,mon_dataset,10.46,prix incohérent avec le même modèle
+BMW,Serie 1,2012.0,220000.0,Petrol,Manual,6.0,450000.0,kaggle,10.84,prix incohérent avec le même modèle
+Citroën,C4,2008.0,254000.0,Petrol,Automatic,7.0,230000.0,kaggle,10.95,prix incohérent avec le même modèle
+Peugeot,206+,2012.0,244000.0,Petrol,Manual,4.0,260000.0,kaggle,12.68,prix incohérent avec le même modèle
+Renault,Clio,2000.0,,Petrol,Manual,4.0,8500.0,kaggle,0.49,republication (mêmes 7 variables)
+Fiat,Cinquecento,1996.0,218947.0,Petrol,Manual,4.0,8000.0,kaggle,0.64,republication (mêmes 7 variables)
+Nissan,Micra,2017.0,170000.0,Petrol,Manual,5.0,21900.0,mon_dataset,0.77,republication (mêmes 7 variables)
+Renault,Kadjar,2018.0,210000.0,Petrol,Manual,7.0,44998.0,mon_dataset,0.8,republication (mêmes 7 variables)
+Škoda,Fabia,2021.0,,Petrol,Manual,4.0,33500.0,kaggle,0.8,republication (mêmes 7 variables)
+Citroën,C4 Cactus,2013.0,,Petrol,Manual,6.0,25000.0,kaggle,0.81,republication (mêmes 7 variables)
+Chevrolet,Aveo,2011.0,250000.0,Petrol,Automatic,5.0,17500.0,mon_dataset,0.83,republication (mêmes 7 variables)
+Renault,Clio,2021.0,,Petrol,Manual,4.0,35500.0,kaggle,0.83,republication (mêmes 7 variables)
+Haval,H6,2019.0,130000.0,Petrol,Automatic,9.0,57000.0,kaggle,0.85,republication (mêmes 7 variables)
+Peugeot,208,2015.0,,Petrol,Manual,5.0,24000.0,kaggle,0.86,republication (mêmes 7 variables)
+Citroën,C3,2012.0,250000.0,Petrol,Manual,5.0,22500.0,mon_dataset,0.87,republication (mêmes 7 variables)
+Volkswagen,Golf 8,2020.0,130000.0,Petrol,Manual,6.0,72000.0,kaggle,0.87,republication (mêmes 7 variables)
+Nissan,Qashqai,2018.0,217000.0,Diesel,Manual,6.0,49000.0,mon_dataset,0.88,republication (mêmes 7 variables)
+Peugeot,106,1998.0,,Petrol,Manual,4.0,11000.0,kaggle,0.88,republication (mêmes 7 variables)
+Kia,Sportage,2020.0,120000.0,Petrol,Automatic,11.0,72000.0,kaggle,0.88,republication (mêmes 7 variables)
+Chevrolet,Cruze,2012.0,280000.0,Petrol,Manual,7.0,26000.0,mon_dataset,0.89,republication (mêmes 7 variables)
+Hyundai,i10,2022.0,140000.0,Petrol,Manual,5.0,38000.0,mon_dataset,0.92,republication (mêmes 7 variables)
+Peugeot,106,1997.0,,Petrol,Manual,4.0,11500.0,kaggle,0.92,republication (mêmes 7 variables)
+Mercedes-Benz,Classe CLA,2020.0,70000.0,Petrol,Automatic,7.0,107000.0,kaggle,0.92,republication (mêmes 7 variables)
+Volkswagen,Polo,2000.0,,Petrol,Manual,4.0,12200.0,kaggle,0.92,republication (mêmes 7 variables)
+Citroën,Saxo,1999.0,,Petrol,Manual,5.0,11000.0,kaggle,0.92,republication (mêmes 7 variables)
+Renault,Clio,2001.0,,Petrol,Manual,4.0,16500.0,mon_dataset,0.93,republication (mêmes 7 variables)
+Volkswagen,Golf 8,2021.0,90000.0,Petrol,Manual,6.0,76800.0,kaggle,0.93,republication (mêmes 7 variables)
+Renault,Clio,2002.0,,Petrol,Manual,4.0,17500.0,kaggle,0.94,republication (mêmes 7 variables)
+Peugeot,308,2015.0,,Petrol,Manual,5.0,33500.0,kaggle,0.94,republication (mêmes 7 variables)
+Renault,Megane,2007.0,210000.0,Petrol,Automatic,7.0,19000.0,mon_dataset,0.95,republication (mêmes 7 variables)
+Ford,Focus,2016.0,,Petrol,Manual,6.0,38500.0,kaggle,0.95,republication (mêmes 7 variables)
+Volkswagen,Transporter,2021.0,38000.0,Diesel,Manual,5.0,72000.0,kaggle,0.96,republication (mêmes 7 variables)
+Ford,Fiesta,2012.0,211000.0,Petrol,Manual,5.0,27000.0,kaggle,0.98,republication (mêmes 7 variables)
+Renault,Clio,2021.0,,Petrol,Manual,4.0,42000.0,kaggle,0.98,republication (mêmes 7 variables)
+Peugeot,Partner,2021.0,110000.0,Diesel,Manual,5.0,46000.0,kaggle,0.99,republication (mêmes 7 variables)
+Citroën,Nemo,2018.0,,Diesel,Manual,5.0,25000.0,kaggle,0.99,republication (mêmes 7 variables)
+Citroën,C5,2012.0,255000.0,Petrol,Automatic,9.0,27000.0,mon_dataset,1.0,republication (mêmes 7 variables)
+Mercedes-Benz,Classe C,2009.0,200000.0,Petrol,Manual,9.0,45000.0,mon_dataset,1.0,republication (mêmes 7 variables)
+Peugeot,3008,2020.0,128000.0,Petrol,Automatic,7.0,70000.0,mon_dataset,1.0,republication (mêmes 7 variables)
+Renault,Clio,2021.0,116000.0,Petrol,Manual,5.0,43000.0,mon_dataset,1.0,republication (mêmes 7 variables)
+Isuzu,D-MAX,2022.0,95000.0,Diesel,Manual,8.0,68500.0,kaggle,1.0,republication (mêmes 7 variables)
+SsangYong,Tivoli,2022.0,25000.0,Petrol,Manual,6.0,58000.0,kaggle,1.0,republication (mêmes 7 variables)
+Peugeot,106,1997.0,,Petrol,Manual,4.0,12500.0,kaggle,1.0,republication (mêmes 7 variables)
+Mercedes-Benz,Classe A,2022.0,65000.0,Petrol,Automatic,7.0,99000.0,kaggle,1.0,republication (mêmes 7 variables)
+MG,3,2022.0,123000.0,Petrol,Automatic,7.0,40500.0,mon_dataset,1.01,republication (mêmes 7 variables)
+Peugeot,2008,2018.0,90000.0,Petrol,Manual,4.0,41900.0,kaggle,1.01,republication (mêmes 7 variables)
+Renault,Clio,2021.0,60000.0,Petrol,Manual,4.0,44000.0,mon_dataset,1.02,republication (mêmes 7 variables)
+Fiat,500,2022.0,40000.0,Hybrid,Manual,4.0,49000.0,kaggle,1.02,republication (mêmes 7 variables)
+Renault,Kadjar,2018.0,,Petrol,Automatic,7.0,56000.0,kaggle,1.02,republication (mêmes 7 variables)
+Ford,Fiesta,2015.0,,Petrol,Manual,5.0,33500.0,kaggle,1.02,republication (mêmes 7 variables)
+Opel,Meriva,2005.0,200000.0,Diesel,Manual,5.0,17700.0,mon_dataset,1.03,republication (mêmes 7 variables)
+Kia,Rio,2022.0,,Petrol,Manual,5.0,55000.0,kaggle,1.03,republication (mêmes 7 variables)
+Volkswagen,Golf,2019.0,98000.0,Petrol,Manual,6.0,75000.0,kaggle,1.04,republication (mêmes 7 variables)
+Renault,Megane,2006.0,315000.0,Diesel,Manual,5.0,20500.0,kaggle,1.04,republication (mêmes 7 variables)
+Fiat,Uno,2005.0,168000.0,Petrol,Manual,5.0,10000.0,kaggle,1.05,republication (mêmes 7 variables)
+Citroën,C3,2011.0,240000.0,Petrol,Manual,5.0,26000.0,kaggle,1.05,republication (mêmes 7 variables)
+Volkswagen,Tiguan,2023.0,,Hybrid,Automatic,8.0,115000.0,mon_dataset,1.06,republication (mêmes 7 variables)
+Nissan,Qashqai,2011.0,,Diesel,Manual,6.0,38500.0,kaggle,1.06,republication (mêmes 7 variables)
+Audi,Q5,2010.0,190000.0,Petrol,Automatic,13.0,48500.0,kaggle,1.06,republication (mêmes 7 variables)
+Suzuki,Celerio,2024.0,21000.0,Petrol,Manual,4.0,38900.0,kaggle,1.07,republication (mêmes 7 variables)
+Ford,EcoSport,2022.0,,Petrol,Automatic,7.0,65000.0,kaggle,1.07,republication (mêmes 7 variables)
+Peugeot,208,2021.0,106000.0,Petrol,Manual,5.0,36799.0,mon_dataset,1.08,republication (mêmes 7 variables)
+Ford,Fiesta,2010.0,180000.0,Petrol,Manual,4.0,28500.0,kaggle,1.08,republication (mêmes 7 variables)
+Audi,Q3,2022.0,120000.0,Hybrid,Automatic,8.0,119000.0,mon_dataset,1.09,republication (mêmes 7 variables)
+Kia,Sportage,2020.0,100000.0,Petrol,Automatic,8.0,89000.0,kaggle,1.09,republication (mêmes 7 variables)
+Renault,Clio,2021.0,,Petrol,Manual,5.0,47000.0,kaggle,1.09,republication (mêmes 7 variables)
+Opel,Corsa,1995.0,,Petrol,Manual,4.0,12000.0,kaggle,1.09,republication (mêmes 7 variables)
+Audi,Q3,2022.0,120000.0,Hybrid,Automatic,8.0,120000.0,mon_dataset,1.1,republication (mêmes 7 variables)
+Volkswagen,Passat,2011.0,240000.0,Diesel,Manual,5.0,46000.0,kaggle,1.1,republication (mêmes 7 variables)
+Porsche,Cayenne,2012.0,,Diesel,Automatic,15.0,110000.0,kaggle,1.1,republication (mêmes 7 variables)
+Hyundai,i10,2014.0,195000.0,Petrol,Manual,5.0,31000.0,mon_dataset,1.11,republication (mêmes 7 variables)
+Peugeot,301,2013.0,140000.0,Petrol,Manual,5.0,24500.0,mon_dataset,1.11,republication (mêmes 7 variables)
+Mercedes-Benz,Classe A,2013.0,120000.0,Petrol,Manual,,61000.0,kaggle,1.11,republication (mêmes 7 variables)
+Kia,Rio,2022.0,87000.0,Petrol,Manual,5.0,60000.0,mon_dataset,1.12,republication (mêmes 7 variables)
+MG,5,2023.0,50000.0,Petrol,Automatic,7.0,62000.0,mon_dataset,1.12,republication (mêmes 7 variables)
+Peugeot,106,1999.0,,Petrol,Manual,4.0,13500.0,mon_dataset,1.12,republication (mêmes 7 variables)
+Dacia,Sandero,2013.0,51000.0,Petrol,Manual,5.0,39500.0,kaggle,1.12,republication (mêmes 7 variables)
+Mercedes-Benz,Classe C Coupe,2016.0,170000.0,Petrol,Automatic,7.0,86000.0,kaggle,1.12,republication (mêmes 7 variables)
+Kia,Rio,2021.0,,Petrol,Manual,5.0,59000.0,kaggle,1.13,republication (mêmes 7 variables)
+Citroën,C3,2021.0,106000.0,Diesel,Manual,5.0,47000.0,mon_dataset,1.15,republication (mêmes 7 variables)
+Mahindra,Hover,2020.0,100000.0,Petrol,Manual,5.0,33000.0,mon_dataset,1.15,republication (mêmes 7 variables)
+Renault,Symbol,2009.0,356000.0,Petrol,Manual,5.0,29000.0,kaggle,1.16,republication (mêmes 7 variables)
+Renault,Clio,2002.0,,Petrol,Manual,4.0,21500.0,kaggle,1.17,republication (mêmes 7 variables)
+SEAT,Ibiza,2023.0,98000.0,Petrol,Automatic,6.0,65000.0,kaggle,1.19,republication (mêmes 7 variables)
+Renault,Clio,2021.0,100000.0,Petrol,Manual,5.0,52000.0,mon_dataset,1.21,republication (mêmes 7 variables)
+Renault,Megane,2006.0,,Petrol,Manual,6.0,25000.0,kaggle,1.27,republication (mêmes 7 variables)
+Peugeot,Partner,2021.0,,Diesel,Manual,5.0,60000.0,kaggle,1.3,republication (mêmes 7 variables)
+Renault,Clio,1999.0,,Petrol,Manual,4.0,20700.0,kaggle,1.3,republication (mêmes 7 variables)
+Peugeot,Partner,2008.0,,Diesel,Manual,7.0,30000.0,mon_dataset,1.52,republication (mêmes 7 variables)
+Volkswagen,Polo,2020.0,,Petrol,Manual,4.0,93000.0,kaggle,2.02,republication (mêmes 7 variables)
+Opel,Frontera,1997.0,,Diesel,Manual,10.0,28000.0,kaggle,2.55,republication (mêmes 7 variables)

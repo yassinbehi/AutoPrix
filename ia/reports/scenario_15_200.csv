@@ -1,0 +1,8 @@
+﻿cas,n,MAE,err_mediane_%,MAPE_%,a_moins_de_25_%,R2,biais
+"A. modèle actuel, tout le test",1316,8928,10.3,16.9,80.4,0.785,-867
+"B. modèle actuel, test 15-200 k",1233,7906,9.8,14.8,82.6,0.84,294
+"C. réentraîné 15-200 k, test 15-200 k",1233,7594,9.9,14.3,83.3,0.856,-180
+"D. réentraîné 15-200 k, voitures < 15 k",65,5858,49.5,80.6,36.9,-3.694,5456
+"   modèle actuel, voitures < 15 k",65,4037,31.9,54.8,43.1,-1.599,2863
+"E. réentraîné 15-200 k, voitures > 200 k",18,139001,40.5,39.4,33.3,-2.206,-139001
+"   modèle actuel, voitures > 200 k",18,96567,18.8,25.3,61.1,-1.316,-93844

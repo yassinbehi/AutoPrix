@@ -1,0 +1,17 @@
+{
+ "version": "2.2",
+ "algorithm": "Ridge sur log(prix)",
+ "trained_at": "2026-12-18",
+ "sklearn_version": "1.10.0",
+ "model_sha256": "1de6f39f724047d8eea72a2cab4197bbe1d6dab77631aa7838b0228ed1e08063",
+ "training_year_max": 2026,
+ "n_train": 5256,
+ "n_test": 1316,
+ "metrics": {
+  "mae": 8928,
+  "rmse": 21659,
+  "r2": 0.785,
+  "median_error_pct": 10.3
+ },
+ "badge_threshold_pct": 20
+}

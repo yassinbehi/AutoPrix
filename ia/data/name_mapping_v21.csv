@@ -1,0 +1,587 @@
+﻿brand_source,model_source,brand,model
+Alfa Romeo,Gt,Alfa Romeo,GT
+Alfa Romeo,Giulietta,Alfa Romeo,Giulietta
+Alfa Romeo,Mito,Alfa Romeo,Mito
+Audi,100,Audi,100
+Audi,80,Audi,80
+Audi,A1,Audi,A1
+Audi,A2,Audi,A2
+Audi,A3,Audi,A3
+Audi,A4,Audi,A4
+Audi,A5,Audi,A5
+Audi,A6,Audi,A6
+Audi,A7,Audi,A7
+Audi,A8,Audi,A8
+Audi,Allroad,Audi,Allroad
+Audi,Q3,Audi,Q3
+Audi,Q5,Audi,Q5
+Audi,Q7,Audi,Q7
+Audi,S2,Audi,S2
+BMW,Cabriolet,BMW,Cabriolet
+BMW,M,BMW,M
+BMW,M3,BMW,M3
+BMW,Serie 1,BMW,Serie 1
+BMW,Serie 2,BMW,Serie 2
+BMW,Serie 3,BMW,Serie 3
+BMW,Serie 3 GT,BMW,Serie 3 GT
+BMW,Serie 4,BMW,Serie 4
+BMW,Serie 5,BMW,Serie 5
+BMW,Serie 7,BMW,Serie 7
+BMW,X1,BMW,X1
+BMW,X3,BMW,X3
+BMW,X5,BMW,X5
+BMW,X6,BMW,X6
+BYD,F1,BYD,F1
+BYD,F3,BYD,F3
+Bentley,Continental s,Bentley,Continental S
+Cadillac,Escalade,Cadillac,Escalade
+Chery,A1,Chery,A1
+Chery,A3,Chery,A3
+Chery,A5,Chery,A5
+Chery,QQ,Chery,QQ
+Chery,Tiggo,Chery,Tiggo
+Chevrolet,Aveo,Chevrolet,Aveo
+Chevrolet,Captiva,Chevrolet,Captiva
+Chevrolet,Cavalier,Chevrolet,Cavalier
+Chevrolet,Cruze,Chevrolet,Cruze
+Chevrolet,Optra,Chevrolet,Optra
+Chevrolet,S-10,Chevrolet,S-10
+Chevrolet,SSR,Chevrolet,SSR
+Chevrolet,Silverado,Chevrolet,Silverado
+Chevrolet,Spark,Chevrolet,Spark
+Chrysler,Grand Voyager,Chrysler,Grand Voyager
+Chrysler,Pacifica,Chrysler,Pacifica
+Citroen,2 CV,Citroën,2CV
+Citroen,AX,Citroën,AX
+Citroën,BX,Citroën,BX
+Citroen,Berlingo,Citroën,Berlingo
+Citroen,C-Elysée,Citroën,C-Elysée
+Citroen,C1,Citroën,C1
+Citroen,C15,Citroën,C15
+Citroen,C2,Citroën,C2
+Citroen,C3,Citroën,C3
+Citroen,C3 Picasso,Citroën,C3 Picasso
+Citroen,C35,Citroën,C35
+Citroen,C4,Citroën,C4
+Citroën,C4 Aircross,Citroën,C4 Aircross
+Citroen,C4 Cactus,Citroën,C4 Cactus
+Citroen,C4 Picasso,Citroën,C4 Picasso
+Citroen,C5,Citroën,C5
+Citroen,CX,Citroën,CX
+Citroen,DS,Citroën,DS
+Citroen,DS23,Citroën,DS23
+Citroen,DS3,Citroën,DS3
+Citroen,DS4,Citroën,DS4
+Citroen,DS5,Citroën,DS5
+Citroen,Grand C4 Picasso,Citroën,Grand C4 Picasso
+Citroen,Jumper,Citroën,Jumper
+Citroen,Jumpy,Citroën,Jumpy
+Citroen,Nemo,Citroën,Nemo
+Citroen,Saxo,Citroën,Saxo
+Citroen,XM,Citroën,XM
+Citroen,Xsara,Citroën,Xsara
+Citroen,Xsara Picasso,Citroën,Xsara Picasso
+Dacia,Dokker,Dacia,Dokker
+Dacia,Duster,Dacia,Duster
+Dacia,Logan,Dacia,Logan
+Dacia,Logan MCV,Dacia,Logan MCV
+Dacia,Sandero,Dacia,Sandero
+Daewoo,Rezzo,Daewoo,Rezzo
+Dongfeng,s50,Dongfeng,S50
+Fiat,127,Fiat,127
+Fiat,500,Fiat,500
+Fiat,500C,Fiat,500C
+Fiat,500L,Fiat,500L
+Fiat,500X,Fiat,500X
+Fiat,Bravo,Fiat,Bravo
+Fiat,Cinquecento,Fiat,Cinquecento
+Fiat,Doblo,Fiat,Doblo
+Fiat,Fiorino,Fiat,Fiorino
+Fiat,Grande Punto,Fiat,Grande Punto
+Fiat,Linea,Fiat,Linea
+Fiat,Palio,Fiat,Palio
+Fiat,Panda,Fiat,Panda
+Fiat,Pinto,Fiat,Pinto
+Fiat,Punto,Fiat,Punto
+Fiat,Scudo,Fiat,Scudo
+Fiat,Seicento,Fiat,Seicento
+Fiat,Siena,Fiat,Siena
+Fiat,Tipo,Fiat,Tipo
+Fiat,Uno,Fiat,Uno
+Ford,ECOSPORT,Ford,EcoSport
+Ford,Escort,Ford,Escort
+Ford,Explorer,Ford,Explorer
+Ford,Fiesta,Ford,Fiesta
+Ford,Focus,Ford,Focus
+Ford,Focus C-MAX,Ford,Focus C-MAX
+Ford,Fusion,Ford,Fusion
+Ford,Ka,Ford,Ka
+Ford,Kuga,Ford,Kuga
+Ford,Mondeo,Ford,Mondeo
+Ford,Puma,Ford,Puma
+Ford,Ranger,Ford,Ranger
+Ford,Sierra,Ford,Sierra
+Ford,Tourneo,Ford,Tourneo
+Ford,Transit,Ford,Transit
+Ford,Victoria,Ford,Victoria
+GMC,Hover,GMC,Hover
+Geely,GK-GL,Geely,GK-GL
+Geely,GK-GS,Geely,GK-GS
+Geely,LC,Geely,LC
+Geely,MK-GS,Geely,MK-GS
+Haval,H6,Haval,H6
+Haval,jolion,Haval,Jolion
+Honda,Accord,Honda,Accord
+Honda,Brio Amaze,Honda,Brio Amaze
+Honda,CR-V,Honda,CR-V
+Honda,City,Honda,City
+Honda,Civic,Honda,Civic
+Honda,HR-V,Honda,HR-V
+Honda,Jazz,Honda,Jazz
+Hyundai,Accent,Hyundai,Accent
+Hyundai,Bayon,Hyundai,Bayon
+Hyundai,Coupe,Hyundai,Coupe
+Hyundai,Creta,Hyundai,Creta
+Hyundai,Elantra,Hyundai,Elantra
+Hyundai,Galloper,Hyundai,Galloper
+Hyundai,Grand i10,Hyundai,Grand i10
+Hyundai,H-1,Hyundai,H-1
+Hyundai,H200,Hyundai,H200
+Hyundai,Kona,Hyundai,Kona
+Hyundai,Lantra,Hyundai,Lantra
+Hyundai,Santa Fe,Hyundai,Santa Fe
+Hyundai,Tucson,Hyundai,Tucson
+Hyundai,Veloster,Hyundai,Veloster
+Hyundai,Venue,Hyundai,Venue
+Hyundai,I 10,Hyundai,i10
+Hyundai,I 20,Hyundai,i20
+Hyundai,I 30,Hyundai,i30
+Hyundai,Ix 35,Hyundai,ix35
+Isuzu,D-MAX,Isuzu,D-MAX
+Isuzu,Landwind,Isuzu,Landwind
+Isuzu,Trooper,Isuzu,Trooper
+Iveco,Daily,Iveco,Daily
+Jaguar,XF,Jaguar,XF
+Jaguar,XJ,Jaguar,XJ
+Jeep,CJ5,Jeep,CJ5
+Jeep,Cherokee,Jeep,Cherokee
+Jeep,Commander,Jeep,Commander
+Jeep,Compass,Jeep,Compass
+Jeep,Grand Cherokee,Jeep,Grand Cherokee
+Jeep,Liberty,Jeep,Liberty
+Jeep,Wrangler,Jeep,Wrangler
+Kia,Cadenza,Kia,Cadenza
+Kia,Carens,Kia,Carens
+Kia,Carnival,Kia,Carnival
+Kia,C'eed,Kia,Ceed
+Kia,Cerato,Kia,Cerato
+Kia,K2700,Kia,K2700
+Kia,Mohave,Kia,Mohave
+Kia,Optima,Kia,Optima
+Kia,Picanto,Kia,Picanto
+Kia,Rio,Kia,Rio
+Kia,Seltos,Kia,Seltos
+Kia,Sorento,Kia,Sorento
+Kia,Soul,Kia,Soul
+Kia,Sportage,Kia,Sportage
+Lancia,Ypsilon,Lancia,Ypsilon
+Land Rover,Defender,Land Rover,Defender
+Land Rover,Freelander,Land Rover,Freelander
+Land Rover,Range Rover,Land Rover,Range Rover
+Land Rover,Range Rover Evoque,Land Rover,Range Rover Evoque
+Land Rover,Range Rover Sport,Land Rover,Range Rover Sport
+Lexus,RX,Lexus,RX
+MG,3,MG,3
+MG,5,MG,5
+MG,6,MG,6
+MG,GT,MG,GT
+MG,HS,MG,HS
+MG,RX8,MG,RX8
+MG,ZS,MG,ZS
+MG,ehs,MG,eHS
+MG,e-zs,MG,eZS
+Mahindra,Hover,Mahindra,Hover
+Mahindra,Scorpion,Mahindra,Scorpio
+Mazda,2,Mazda,2
+Mazda,3,Mazda,3
+Mazda,5,Mazda,5
+Mazda,6,Mazda,6
+Mazda,B 2500,Mazda,B2500
+Mazda,BT-50,Mazda,BT-50
+Mazda,CX-5,Mazda,CX-5
+Mazda,CX-9,Mazda,CX-9
+Mazda,E2000,Mazda,E2000
+Mazda,MX3,Mazda,MX3
+Mercedes-Benz,190,Mercedes-Benz,190
+Mercedes-Benz,210,Mercedes-Benz,210
+Mercedes-Benz,220,Mercedes-Benz,220
+Mercedes-Benz,250,Mercedes-Benz,250
+Mercedes-Benz,Citan,Mercedes-Benz,Citan
+Mercedes-Benz,Classe A,Mercedes-Benz,Classe A
+Mercedes-Benz,Classe B,Mercedes-Benz,Classe B
+Mercedes-Benz,Classe C,Mercedes-Benz,Classe C
+Mercedes-Benz,Classe C Coupe,Mercedes-Benz,Classe C Coupe
+Mercedes-Benz,Classe CL,Mercedes-Benz,Classe CL
+Mercedes-Benz,Classe CLA,Mercedes-Benz,Classe CLA
+Mercedes-Benz,Classe CLC,Mercedes-Benz,Classe CLC
+Mercedes-Benz,Classe CLK,Mercedes-Benz,Classe CLK
+Mercedes-Benz,Classe CLS,Mercedes-Benz,Classe CLS
+Mercedes-Benz,Classe E,Mercedes-Benz,Classe E
+Mercedes-Benz,Classe G,Mercedes-Benz,Classe G
+Mercedes-Benz,Classe GLA,Mercedes-Benz,Classe GLA
+Mercedes-Benz,Classe GLC,Mercedes-Benz,Classe GLC
+Mercedes-Benz,Classe GLE,Mercedes-Benz,Classe GLE
+Mercedes-Benz,Classe GLK,Mercedes-Benz,Classe GLK
+Mercedes-Benz,Classe M,Mercedes-Benz,Classe ML
+Mercedes-Benz,Classe ML,Mercedes-Benz,Classe ML
+Mercedes-Benz,Classe S,Mercedes-Benz,Classe S
+Mercedes-Benz,E Coupé,Mercedes-Benz,E Coupé
+Mercedes-Benz,MB,Mercedes-Benz,MB
+Mercedes-Benz,Sprinter,Mercedes-Benz,Sprinter
+Mercedes-Benz,Utilitaire,Mercedes-Benz,Utilitaire
+Mercedes-Benz,Vito,Mercedes-Benz,Vito
+Mini,Cooper,Mini,Cooper
+Mini,Country Man,Mini,Countryman
+Mini,One,Mini,One
+Mitsubishi,Canter,Mitsubishi,Canter
+Mitsubishi,L200,Mitsubishi,L200
+Mitsubishi,Lancer,Mitsubishi,Lancer
+Mitsubishi,Nativa,Mitsubishi,Nativa
+Mitsubishi,Outlander,Mitsubishi,Outlander
+Mitsubishi,Pajero,Mitsubishi,Pajero
+Mitsubishi,Pajero Sport,Mitsubishi,Pajero Sport
+Nissan,Almera,Nissan,Almera
+Nissan,Juke,Nissan,Juke
+Nissan,Maxima,Nissan,Maxima
+Nissan,Micra,Nissan,Micra
+Nissan,Murano,Nissan,Murano
+Nissan,Navara,Nissan,Navara
+Nissan,Pathfinder,Nissan,Pathfinder
+Nissan,Patrol,Nissan,Patrol
+Nissan,Patrol GR,Nissan,Patrol GR
+Nissan,Pick up,Nissan,Pick-up
+Nissan,primera,Nissan,Primera
+Nissan,Qashqai,Nissan,Qashqai
+Nissan,Terrano,Nissan,Terrano
+Nissan,Urvan,Nissan,Urvan
+Nissan,X-Trail,Nissan,X-Trail
+Opel,Agila,Opel,Agila
+Opel,Astra,Opel,Astra
+Opel,Combo,Opel,Combo
+Opel,Corsa,Opel,Corsa
+Opel,Frontera,Opel,Frontera
+Opel,Insignia,Opel,Insignia
+Opel,Kadett,Opel,Kadett
+Opel,Meriva,Opel,Meriva
+Opel,Mokka,Opel,Mokka
+Opel,Movano,Opel,Movano
+Opel,Sintra,Opel,Sintra
+Opel,Vectra,Opel,Vectra
+Opel,Vivaro,Opel,Vivaro
+Opel,Zafira,Opel,Zafira
+Peugeot,1007,Peugeot,1007
+Peugeot,106,Peugeot,106
+Peugeot,107,Peugeot,107
+Peugeot,2008,Peugeot,2008
+Peugeot,205,Peugeot,205
+Peugeot,206,Peugeot,206
+Peugeot,206 CC,Peugeot,206 CC
+Peugeot,206 SW,Peugeot,206 SW
+Peugeot,206+,Peugeot,206+
+Peugeot,207,Peugeot,207
+Peugeot,207 SW,Peugeot,207 SW
+Peugeot,208,Peugeot,208
+Peugeot,3008,Peugeot,3008
+Peugeot,301,Peugeot,301
+Peugeot,305,Peugeot,305
+Peugeot,306,Peugeot,306
+Peugeot,307,Peugeot,307
+Peugeot,308,Peugeot,308
+Peugeot,308 SW,Peugeot,308 SW
+Peugeot,309,Peugeot,309
+Peugeot,4008,Peugeot,4008
+Peugeot,404,Peugeot,404
+Peugeot,405,Peugeot,405
+Peugeot,406,Peugeot,406
+Peugeot,407,Peugeot,407
+Peugeot,407 SW,Peugeot,407 SW
+Peugeot,5008,Peugeot,5008
+Peugeot,504,Peugeot,504
+Peugeot,505,Peugeot,505
+Peugeot,508,Peugeot,508
+Peugeot,607,Peugeot,607
+Peugeot,806,Peugeot,806
+Peugeot,807,Peugeot,807
+Peugeot,Bipper,Peugeot,Bipper
+Peugeot,Boxer,Peugeot,Boxer
+Peugeot,Expert,Peugeot,Expert
+Peugeot,J9,Peugeot,J9
+Peugeot,Partner,Peugeot,Partner
+Peugeot,RCZ,Peugeot,RCZ
+Peugeot,Tepee,Peugeot,Tepee
+Porsche,Cayenne,Porsche,Cayenne
+Porsche,Panamera,Porsche,Panamera
+Renault,30,Renault,30
+Renault,Captur,Renault,Captur
+Renault,Capture,Renault,Captur
+Renault,Clio,Renault,Clio
+Renault,Express,Renault,Express
+Renault,Fluence,Renault,Fluence
+Renault,Kadjar,Renault,Kadjar
+Renault,Kangoo,Renault,Kangoo
+Renault,Koleos,Renault,Koleos
+Renault,Laguna,Renault,Laguna
+Renault,Laguna Estate,Renault,Laguna Estate
+Renault,Master,Renault,Master
+Renault,Megane,Renault,Megane
+Renault,Megane CC,Renault,Megane CC
+Renault,Megane Estate,Renault,Megane Estate
+Renault,Microbus,Renault,Microbus
+Renault,19,Renault,R19
+Renault,R19,Renault,R19
+Renault,R20,Renault,R20
+Renault,R21,Renault,R21
+Renault,R4,Renault,R4
+Renault,R5,Renault,R5
+Renault,R9,Renault,R9
+Renault,Scenic,Renault,Scenic
+Renault,Super 5,Renault,Super 5
+Renault,Symbol,Renault,Symbol
+Renault,Trafic,Renault,Trafic
+Renault,Twingo,Renault,Twingo
+Renault,Vel Satis,Renault,Vel Satis
+SEAT,Altea,SEAT,Altea
+Seat,Altea XL,SEAT,Altea XL
+SEAT,Arosa,SEAT,Arosa
+SEAT,Exeo,SEAT,Exeo
+SEAT,Ibiza,SEAT,Ibiza
+SEAT,Leon,SEAT,Leon
+SEAT,Leon ST,SEAT,Leon ST
+SEAT,Tarraco,SEAT,Tarraco
+Smart,Smart,Smart,Smart
+SsangYong,Actyon,SsangYong,Actyon
+Ssangyong,Family,SsangYong,Family
+SsangYong,Korando,SsangYong,Korando
+SsangYong,Rexton,SsangYong,Rexton
+SsangYong,Tivoli,SsangYong,Tivoli
+Suzuki,Alto,Suzuki,Alto
+Suzuki,Baleno,Suzuki,Baleno
+Suzuki,Carry,Suzuki,Carry
+Suzuki,Celerio,Suzuki,Celerio
+Suzuki,Grand Vitara,Suzuki,Grand Vitara
+Suzuki,Ignis,Suzuki,Ignis
+Suzuki,Jimmy,Suzuki,Jimny
+Suzuki,Jimny,Suzuki,Jimny
+Suzuki,Maruti,Suzuki,Maruti
+Suzuki,SX4,Suzuki,SX4
+Suzuki,Samurai,Suzuki,Samurai
+Suzuki,Swift,Suzuki,Swift
+Suzuki,Vitara,Suzuki,Vitara
+Toyota,Auris,Toyota,Auris
+Toyota,Avensis,Toyota,Avensis
+Toyota,Aygo,Toyota,Aygo
+Toyota,C-HR,Toyota,C-HR
+Toyota,Camry,Toyota,Camry
+Toyota,Corolla,Toyota,Corolla
+Toyota,Corolla verso,Toyota,Corolla Verso
+Toyota,Hi Ace,Toyota,Hiace
+Toyota,Hilux,Toyota,Hilux
+Toyota,Land Cruiser,Toyota,Land Cruiser
+Toyota,MR,Toyota,MR
+Toyota,Prado,Toyota,Prado
+Toyota,RAV 4,Toyota,RAV4
+Toyota,Sienna,Toyota,Sienna
+Toyota,Starlet,Toyota,Starlet
+Toyota,Tundra,Toyota,Tundra
+Toyota,Yaris,Toyota,Yaris
+Toyota,Yaris Verso,Toyota,Yaris Verso
+Volkswagen,Amarok,Volkswagen,Amarok
+Volkswagen,Beetle,Volkswagen,Beetle
+Volkswagen,CC,Volkswagen,CC
+Volkswagen,Caddy,Volkswagen,Caddy
+Volkswagen,Crafter,Volkswagen,Crafter
+Volkswagen,EOS,Volkswagen,EOS
+Volkswagen,Fox,Volkswagen,Fox
+Volkswagen,Golf,Volkswagen,Golf
+Volkswagen,Golf 2,Volkswagen,Golf 2
+Volkswagen,Golf 3,Volkswagen,Golf 3
+Volkswagen,Golf 4,Volkswagen,Golf 4
+Volkswagen,Golf 5,Volkswagen,Golf 5
+Volkswagen,Golf 6,Volkswagen,Golf 6
+Volkswagen,Golf 7,Volkswagen,Golf 7
+Volkswagen,Golf 8,Volkswagen,Golf 8
+Volkswagen,Golf Plus,Volkswagen,Golf Plus
+Volkswagen,Jetta,Volkswagen,Jetta
+Volkswagen,LT,Volkswagen,LT
+Volkswagen,Multivan,Volkswagen,Multivan
+Volkswagen,New Beetle,Volkswagen,New Beetle
+Volkswagen,Passat,Volkswagen,Passat
+Volkswagen,Passat CC,Volkswagen,Passat CC
+Volkswagen,Polo,Volkswagen,Polo
+Volkswagen,Scirocco,Volkswagen,Scirocco
+Volkswagen,T-ROC,Volkswagen,T-Roc
+Volkswagen,Tiguan,Volkswagen,Tiguan
+Volkswagen,Touareg,Volkswagen,Touareg
+Volkswagen,Touran,Volkswagen,Touran
+Volkswagen,Transporter,Volkswagen,Transporter
+Volkswagen,UP,Volkswagen,Up
+Volkswagen,Vento,Volkswagen,Vento
+Volvo,S60,Volvo,S60
+Volvo,XC60,Volvo,XC60
+Volvo,XC70,Volvo,XC70
+Volvo,XC90,Volvo,XC90
+Wallyscar,619,Wallyscar,619
+Wallyscar,719,Wallyscar,719
+Wallyscar,IRIS,Wallyscar,Iris
+Wallyscar,wolf,Wallyscar,Wolf
+Skoda,Fabia,Škoda,Fabia
+Skoda,Octavia,Škoda,Octavia
+Škoda,Rapid,Škoda,Rapid
+Skoda,Roomster,Škoda,Roomster
+Audi,Q3 Sportback,Audi,Q3
+Audi,A3 Sportback,Audi,A3
+Audi,A3 Berline,Audi,A3
+Audi,A5 Sportback,Audi,A5
+BMW,Série 4 Gran Coupé,BMW,Serie 4
+BMW,Série 4 Coupé,BMW,Serie 4
+BMW,Série 2 Gran Coupé,BMW,Serie 2
+BMW,Série 1 3p,BMW,Serie 1
+BMW,Série 1 5p,BMW,Serie 1
+Chery,Tiggo 2,Chery,Tiggo
+Chery,Tiggo 3X,Chery,Tiggo
+Chery,Tiggo 7 Pro,Chery,Tiggo
+Chery,Tiggo 8,Chery,Tiggo
+Chery,Tiggo 8 Pro,Chery,Tiggo
+Citroën,Berlingo Van,Citroën,Berlingo
+Citroën,C3 Populaire,Citroën,C3
+Dacia,Dokker Van,Dacia,Dokker
+Dacia,Sandero Stepway,Dacia,Sandero
+Fiat,Panda City Cross,Fiat,Panda
+Ford,Ranger Raptor,Ford,Ranger
+Ford,Focus sedan,Ford,Focus
+Hyundai,i30 Fastback,Hyundai,i30
+Isuzu,D-Max Double Cabine,Isuzu,D-MAX
+Isuzu,D-Max Simple Cabine,Isuzu,D-MAX
+Iveco,Daily Simple Cabine,Iveco,Daily
+Jeep,Wrangler Unlimited,Jeep,Wrangler
+Kia,Rio 5p,Kia,Rio
+Kia,Rio Berline,Kia,Rio
+Kia,cee'd Sporty Wagon,Kia,Ceed
+Land Rover,Defender 110,Land Rover,Defender
+MG,3 Hybrid+,MG,3
+Mahindra,Scorpio SUV,Mahindra,Scorpio
+Mazda,2 Sedan,Mazda,2
+Mazda,3 sedan,Mazda,3
+Mercedes-Benz,CLA,Mercedes-Benz,Classe CLA
+Mercedes-Benz,GLA,Mercedes-Benz,Classe GLA
+Mercedes-Benz,GLC,Mercedes-Benz,Classe GLC
+Mercedes-Benz,GLE,Mercedes-Benz,Classe GLE
+Mercedes-Benz,GLC Coupé,Mercedes-Benz,Classe GLC
+Mercedes-Benz,GLE Coupé,Mercedes-Benz,Classe GLE
+Mercedes-Benz,CLS,Mercedes-Benz,Classe CLS
+Mercedes-Benz,ML,Mercedes-Benz,Classe ML
+Mercedes-Benz,Classe E coupé,Mercedes-Benz,E Coupé
+Mercedes-Benz,Classe A Berline,Mercedes-Benz,Classe A
+Mini,John Cooper Works,Mini,Cooper
+Mini,Cooper 3 portes,Mini,Cooper
+Mitsubishi,L200 Sportero,Mitsubishi,L200
+Peugeot,Bipper Tepee,Peugeot,Bipper
+Peugeot,206 Berline,Peugeot,206
+Porsche,Cayenne Coupé,Porsche,Cayenne
+Seat,Leon SC,SEAT,Leon
+SsangYong,Actyon Sports,SsangYong,Actyon
+Suzuki,Jimny 3 portes,Suzuki,Jimny
+Toyota,Hilux Double Cabine,Toyota,Hilux
+Toyota,Land Cruiser 76,Toyota,Land Cruiser
+Volkswagen,Polo Sedan,Volkswagen,Polo
+Volkswagen,Caddy Cargo,Volkswagen,Caddy
+Volkswagen,Caddy Combi,Volkswagen,Caddy
+Volkswagen,Multivan 6.1,Volkswagen,Multivan
+GWM,Haval H6,Haval,H6
+GWM,Haval Jolion,Haval,Jolion
+DS,3,Citroën,DS3
+Mahindra,Scorpio,Mahindra,Scorpio
+Toyota,Agya,Toyota,Agya
+Mercedes-Benz,CLE Coupé,Mercedes-Benz,CLE Coupé
+Jeep,Renegade,Jeep,Renegade
+Suzuki,Ciaz,Suzuki,Ciaz
+Citroën,C4 X,Citroën,C4 X
+Volkswagen,Virtus,Volkswagen,Virtus
+Ford,Everest,Ford,Everest
+Suzuki,S-Presso,Suzuki,S-Presso
+BYD,Song Plus,BYD,Song Plus
+Audi,Q2,Audi,Q2
+BMW,X2,BMW,X2
+Mitsubishi,Mirage,Mitsubishi,Mirage
+Cupra,Formentor,Cupra,Formentor
+Land Rover,Range Rover Velar,Land Rover,Range Rover Velar
+Peugeot,Pickup,Peugeot,Pickup
+Geely,Coolray,Geely,Coolray
+Kia,XCeed,Kia,XCeed
+SEAT,Arona,SEAT,Arona
+Škoda,Superb,Škoda,Superb
+SsangYong,XLV,SsangYong,XLV
+Mahindra,XUV 300,Mahindra,XUV 300
+Mitsubishi,Eclipse Cross,Mitsubishi,Eclipse Cross
+DS,7 Crossback,DS,7 Crossback
+Nissan,Rogue,Nissan,Rogue
+Mahindra,KUV 100,Mahindra,KUV 100
+Abarth,500,Abarth,500
+Geely,GX3,Geely,GX3
+Alfa Romeo,156,Alfa Romeo,156
+Land Rover,Discovery Sport,Land Rover,Discovery Sport
+BYD,Song,BYD,Song
+Tata,Xenon SC,Tata,Xenon SC
+Dongfeng,Forthing T5 EVO,Dongfeng,Forthing T5 EVO
+Geely,GX3 Pro,Geely,GX3 Pro
+Fiat,Ducato,Fiat,Ducato
+GWM,Poer AT,GWM,Poer AT
+BMW,XM,BMW,XM
+Cupra,Leon,Cupra,Leon
+SEAT,Ateca,SEAT,Ateca
+BMW,Série 6 Cabriolet,BMW,Série 6 Cabriolet
+GWM,M4,GWM,M4
+Smart,ForFour,Smart,ForFour
+Geely,Emgrand,Geely,Emgrand
+Škoda,Karoq,Škoda,Karoq
+Porsche,Macan,Porsche,Macan
+Chery,Arrizo 5,Chery,Arrizo 5
+Chevrolet,Malibu,Chevrolet,Malibu
+GAC,GS3,GAC,GS3
+Kia,Stonic,Kia,Stonic
+Toyota,Corolla Cross Hybride,Toyota,Corolla Cross Hybride
+Peugeot,Landtrek Double Cabine,Peugeot,Landtrek Double Cabine
+Volkswagen,T-Cross,Volkswagen,T-Cross
+Jetour,T2 Hybride,Jetour,T2 Hybride
+BYD,Seal,BYD,Seal
+Renault,Arkana,Renault,Arkana
+Škoda,Kamiq,Škoda,Kamiq
+Hyundai,Autre,Hyundai,Autre
+DFSK,Glory 500,DFSK,Glory 500
+Volvo,S80,Volvo,S80
+Mercedes-Benz,200,Mercedes-Benz,200
+Audi,Q8,Audi,Q8
+Chevrolet,Sonic 4p,Chevrolet,Sonic 4p
+Nissan,Altima,Nissan,Altima
+Volkswagen,Tayron,Volkswagen,Tayron
+Volkswagen,Taigo,Volkswagen,Taigo
+Mitsubishi,Attrage,Mitsubishi,Attrage
+Jetour,T1,Jetour,T1
+Chevrolet,Camaro,Chevrolet,Camaro
+Jaguar,X-Type,Jaguar,X-Type
+BMW,X4,BMW,X4
+Jetour,T2,Jetour,T2
+SsangYong,Stavic,SsangYong,Stavic
+Dongfeng,Shine,Dongfeng,Shine
+BYD,King,BYD,King
+Kia,Sonet,Kia,Sonet
+Renault,Rafale,Renault,Rafale
+Toyota,Yaris Cross Hybride,Toyota,Yaris Cross Hybride
+Lada,4x4,Lada,4x4
+Chevrolet,Sonic,Chevrolet,Sonic
+Land Rover,Discovery,Land Rover,Discovery
+Mercedes-Benz,GLB,Mercedes-Benz,GLB
+Hyundai,Palisade,Hyundai,Palisade
+Mercedes-Benz,Classe X,Mercedes-Benz,Classe X
+Hummer,H3,Hummer,H3
+Opel,Calibra,Opel,Calibra
