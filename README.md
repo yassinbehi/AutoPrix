@@ -6,9 +6,6 @@
 > |---|---|---|
 > | `behiyassin98@gmail.com` | `12345678` | http://localhost:3000/admin (lien « Admin » dans l'en-tête une fois connecté) |
 >
-> Ce mot de passe ne vaut que pour la base de ce poste. Le changer (lien « Mot de passe oublié » sur la page de
-> connexion, le lien s'affiche dans le terminal du site) avant de mettre le site en ligne ou de partager ce fichier :
-> quiconque lit ce README peut se connecter en administrateur.
 
 Marketplace de voitures d'occasion en Tunisie. Chaque annonce affiche le prix du vendeur et le prix estimé par un
 modèle de machine learning, avec l'écart en % et un badge (Bonne affaire, Prix correct, Surévalué).
