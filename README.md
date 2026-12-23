@@ -98,8 +98,10 @@ Chacun retrouve ses annonces dans « Mes voitures ». On peut aussi créer un co
 ## E-mails
 
 Le site envoie un lien pour confirmer l'adresse (obligatoire avant de publier) et un lien « mot de passe oublié ».
-Aucun service d'envoi n'est branché : les e-mails s'affichent dans le terminal du site (terminal 2). Copier le lien
-dans le navigateur.
+Par défaut (`EMAIL_TRANSPORT=console`), les e-mails s'affichent dans le terminal du site (terminal 2) : copier le lien
+dans le navigateur. Pour un envoi réel avec Brevo, mettre dans `web/.env` `EMAIL_TRANSPORT=brevo`, `BREVO_API_KEY` et
+`EMAIL_EXPEDITEUR` (adresse vérifiée dans Brevo), puis essayer dans `web/` : `npm run email -- vous@exemple.tn`.
+Un site en HTTPS refuse le mode `console`.
 
 ## Administration
 
@@ -137,6 +139,28 @@ cd web
 npm test                              # site (la base doit être démarrée)
 npm run lint
 ```
+
+## Mise en ligne (gratuite)
+
+API sur Render, site sur Vercel, base Prisma Postgres (Vercel Marketplace), e-mails par Brevo.
+
+1. **Base** : dans Vercel, Storage > Prisma Postgres, région Francfort, offre gratuite. Puis lancer
+   `npx prisma migrate deploy` avec son adresse directe (`DATABASE_URL`).
+2. **Render** : New > Blueprint, choisir ce dépôt (`render.yaml`), et donner une nouvelle clé `AUTOPRIX_API_KEY`.
+3. **Vercel** : importer ce dépôt avec `web` comme Root Directory, et définir avant la compilation :
+
+| Variable | Valeur |
+|---|---|
+| `DATABASE_URL`, `DATABASE_URL_POOLED` | ajoutées par Vercel quand la base est reliée au projet |
+| `AUTH_SECRET` | nouvelle clé, différente de celle du poste local |
+| `API_SECRET` | même valeur que `AUTOPRIX_API_KEY` sur Render |
+| `FASTAPI_URL` | adresse `https://` du service Render |
+| `NEXTAUTH_URL` | adresse `https://` du site |
+| `EMAIL_TRANSPORT`, `BREVO_API_KEY`, `EMAIL_EXPEDITEUR` | `brevo`, clé d'API, expéditeur vérifié |
+| `TRUST_PROXY` | `1` |
+
+L'API gratuite s'endort après 15 minutes sans visite. Ouvrir « Vendre ma voiture » la réveille (environ une minute) ;
+un service de surveillance qui appelle `/health` toutes les 10 minutes la garde éveillée.
 
 ## En cas de problème
 

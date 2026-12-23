@@ -23,6 +23,8 @@ python -m venv .venv                                              # une seule fo
 .venv\Scripts\python -m pytest -q                                 # tests
 ```
 
+En ligne, seul `requirements-api.txt` est installé (voir `render.yaml` à la racine).
+
 ## API
 
 | Adresse | Rôle |

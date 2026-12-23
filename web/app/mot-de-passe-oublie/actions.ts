@@ -1,5 +1,6 @@
 "use server";
 
+import { after } from "next/server";
 import { z } from "zod";
 import { envoyerReinitialisation } from "@/lib/comptes";
 import { adresseIp, autoriser } from "@/lib/frequence";
@@ -21,7 +22,8 @@ export async function demanderReinitialisation(_: EtatOubli, formulaire: FormDat
   if (await autoriser("oubliEmail", adresse)) {
     const utilisateur = await prisma.utilisateur.findUnique({ where: { email: adresse } });
     if (utilisateur) {
-      await envoyerReinitialisation(utilisateur).catch((erreur) => console.error("E-mail non envoyé :", erreur));
+      // Après la réponse : attendre l'envoi ici révélerait, par la durée, que le compte existe
+      after(() => envoyerReinitialisation(utilisateur).catch((erreur) => console.error("E-mail non envoyé :", erreur)));
     }
   }
   return { email, envoye: true, erreurs: {} };

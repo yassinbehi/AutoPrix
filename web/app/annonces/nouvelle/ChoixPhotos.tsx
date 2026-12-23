@@ -3,7 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { PHOTOS_MAX } from "@/lib/limites";
 
-const COTE_MAX = 1600;
+const COTE_MAX = 1280; // même taille que celle enregistrée par le serveur (lib/photos.ts)
+// Vercel refuse un envoi de plus de 4,5 Mo : toutes les photos ensemble restent sous 4 Mo
+const POIDS_MAX = Math.floor(4_000_000 / PHOTOS_MAX);
+const QUALITES = [0.82, 0.7, 0.55, 0.4, 0.25];
 
 // Réduit la photo avant l'envoi : quelques centaines de Ko au lieu de plusieurs Mo.
 async function reduire(fichier: File): Promise<File> {
@@ -17,9 +20,11 @@ async function reduire(fichier: File): Promise<File> {
   dessin.fillRect(0, 0, toile.width, toile.height);
   dessin.drawImage(image, 0, 0, toile.width, toile.height);
   image.close();
-  const blob = await new Promise<Blob | null>((ok) => toile.toBlob(ok, "image/jpeg", 0.82));
-  if (!blob) throw new Error("Réduction impossible");
-  return new File([blob], "photo.jpg", { type: "image/jpeg" });
+  for (const qualite of QUALITES) {
+    const blob = await new Promise<Blob | null>((ok) => toile.toBlob(ok, "image/jpeg", qualite));
+    if (blob && blob.size <= POIDS_MAX) return new File([blob], "photo.jpg", { type: "image/jpeg" });
+  }
+  throw new Error("Réduction impossible");
 }
 
 type Props = { photos: File[]; onChange: (photos: File[]) => void; erreur?: string };

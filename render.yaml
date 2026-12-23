@@ -1,0 +1,16 @@
+# API d'estimation sur Render (Blueprint). Le site, lui, est sur Vercel (dossier web/).
+services:
+  - type: web
+    name: autoprix-ia
+    runtime: python
+    plan: free
+    region: frankfurt
+    rootDir: ia
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.3
+      - key: AUTOPRIX_API_KEY # demandée par Render à la création ; même valeur que API_SECRET sur Vercel
+        sync: false

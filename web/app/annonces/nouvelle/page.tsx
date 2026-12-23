@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import Link from "next/link";
+import { after } from "next/server";
+import { lireSante } from "@/lib/api";
 import { utilisateurConnecte } from "@/lib/auth";
 import { chargerListes } from "@/lib/estimation";
 import { ANNONCES_ACTIVES_MAX } from "@/lib/limites";
@@ -35,6 +37,9 @@ export default async function PageNouvelleAnnonce() {
       </main>
     );
   }
+  // Un hébergement gratuit endort l'API : on la réveille pendant que le vendeur remplit le formulaire.
+  // Les listes, gardées en cache, ne suffisent pas à la réveiller.
+  after(() => lireSante().catch(() => {}));
   return (
     <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6">
       <h1 className="font-titre text-3xl font-bold sm:text-4xl">Vendre ma voiture</h1>

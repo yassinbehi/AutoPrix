@@ -10,7 +10,8 @@ export async function GET(_: Request, { params }: RouteContext<"/photos/[id]">) 
   return new Response(photo.contenu, {
     headers: {
       "Content-Type": "image/webp",
-      "Cache-Control": "public, max-age=31536000, immutable",
+      // s-maxage : le CDN la garde un jour, ce qui évite de relire la base à chaque visiteur
+      "Cache-Control": "public, max-age=31536000, s-maxage=86400, immutable",
       "X-Content-Type-Options": "nosniff",
     },
   });

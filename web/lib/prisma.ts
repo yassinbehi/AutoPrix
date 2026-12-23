@@ -5,9 +5,11 @@ import { PrismaClient } from "@/generated/prisma/client";
 
 const global = globalThis as unknown as { prisma?: PrismaClient };
 
-export const prisma =
-  global.prisma ??
-  new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
+// En ligne, Prisma Postgres fournit aussi une adresse « pooled », faite pour les nombreux processus de Vercel.
+// Les migrations gardent DATABASE_URL, l'adresse directe (prisma.config.ts).
+const connectionString = process.env.DATABASE_URL_POOLED || process.env.DATABASE_URL;
+
+export const prisma = global.prisma ?? new PrismaClient({ adapter: new PrismaPg({ connectionString }) });
 
 // En développement, Next.js recharge les fichiers : on garde la même connexion.
 if (process.env.NODE_ENV !== "production") global.prisma = prisma;

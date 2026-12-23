@@ -9,7 +9,8 @@
     "lint": "eslint",
     "postinstall": "prisma generate",
     "test": "vitest run",
-    "admin": "tsx --conditions=react-server prisma/admin.ts"
+    "admin": "tsx --conditions=react-server prisma/admin.ts",
+    "email": "tsx --conditions=react-server prisma/email-essai.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
